@@ -78,6 +78,54 @@ const Q = [
   { id:58, cat:"Endocrine", diff:"Hard", text:"A client with DKA is receiving IV insulin. The potassium is 3.2 mEq/L. What is the priority action?", opts:["Continue the insulin infusion as ordered","Hold the insulin and notify the provider","Increase IV fluids","Administer sodium bicarbonate"], correct:1, rationale:"Insulin drives potassium into cells and can cause life-threatening hypokalemia. With a potassium of 3.2 mEq/L, hold insulin and replace potassium before continuing the insulin infusion." },
   { id:59, cat:"Endocrine", diff:"Medium", text:"A client with hypothyroidism is prescribed levothyroxine. Which symptom indicates the dose may be TOO HIGH?", opts:["Weight gain and fatigue","Bradycardia and constipation","Palpitations, heat intolerance, and anxiety","Dry skin and hair loss"], correct:2, rationale:"Palpitations, heat intolerance, anxiety, and weight loss indicate hyperthyroid symptoms from excessive levothyroxine. The dose should be reassessed and reduced by the provider." },
   { id:60, cat:"Endocrine", diff:"Easy", text:"A client with type 2 diabetes asks the best time to check blood glucose to assess the effectiveness of their evening meal. The nurse recommends:", opts:["Fasting in the morning","2 hours after the evening meal","Immediately before the evening meal","At bedtime only"], correct:1, rationale:"Postprandial glucose checked 2 hours after a meal reflects how well the body managed that meal's glucose load. It is the most direct way to assess mealtime medication effectiveness." },
+
+  // PRIORITY & DELEGATION (10)
+  { id:61, cat:"Priority & Delegation", diff:"Hard", text:"A nurse has four clients. Which should be assessed FIRST? A) Post-appendectomy client with pain 6/10 requesting PRN analgesic. B) COPD client whose O2 sat dropped from 93% to 86% in 30 minutes. C) Diabetic client awaiting morning insulin. D) Post-hip replacement client needing bathroom assistance.", opts:["Client A - post-appendectomy with pain","Client B - COPD with dropping O2 saturation","Client C - diabetic awaiting insulin","Client D - needs ambulation assistance"], correct:1, rationale:"Using ABCs (Airway, Breathing, Circulation), Client B is highest priority. A drop in SpO2 from 93% to 86% represents acute, significant respiratory deterioration. SpO2 of 86% indicates hypoxemia that, if uncorrected, causes hypoxic injury to the brain, heart, and kidneys within minutes. This is immediately life-threatening. Client A's pain, while important for comfort, is not life-threatening. Client C's insulin is scheduled care that can be briefly and safely delayed. Client D's ambulation can be delegated or postponed. Airway and breathing ALWAYS take priority over comfort, scheduled medications, and mobility needs." },
+  { id:62, cat:"Priority & Delegation", diff:"Hard", text:"A charge nurse is assigning tasks. Which task is MOST appropriate for a Licensed Practical Nurse (LPN)?", opts:["Performing the initial admission assessment on a newly admitted stroke client","Developing and updating the nursing care plan for a post-operative client","Administering scheduled oral medications to a stable long-term care client","Teaching a newly diagnosed diabetic how to self-administer insulin"], correct:2, rationale:"The LPN scope includes administering medications to stable clients and performing routine, non-complex care. LPNs CANNOT: perform initial nursing assessments (requires RN-level synthesis and clinical judgment), develop or modify care plans (nursing diagnosis is an RN function), or provide complex health teaching (requires assessment of learning readiness, individualization, and return demonstration evaluation - all RN functions). The RN retains accountability for assessment, planning, evaluation, and teaching. Assigning stable oral medication administration to an LPN is appropriate, safe, and an efficient use of the nursing team." },
+  { id:63, cat:"Priority & Delegation", diff:"Hard", text:"Using Maslow's Hierarchy of Needs, which client requires FIRST priority?", opts:["A client experiencing loneliness asking for company","A client expressing fear about upcoming surgery","A client with serum potassium of 2.8 mEq/L on continuous cardiac monitoring","A client worried about losing their job due to long hospitalization"], correct:2, rationale:"Maslow's places physiological needs at the base - they must be addressed before all other needs. A potassium of 2.8 mEq/L is severe hypokalemia (normal: 3.5-5.0 mEq/L). Hypokalemia causes cardiac membrane hyperpolarization, leading to life-threatening dysrhythmias including ventricular fibrillation, and respiratory muscle weakness. The provider must be notified immediately, potassium replacement anticipated, and the cardiac monitor assessed for changes (flattened T waves, prominent U waves, widened QRS). Loneliness, fear, and financial concerns represent love/belonging, safety, and esteem needs - higher-level needs addressed only after physiological stability is achieved." },
+  { id:64, cat:"Priority & Delegation", diff:"Hard", text:"A NAP reports a delegated client's BP is 88/54 mmHg and the client 'looks pale and sweaty.' What is the nurse's PRIORITY action?", opts:["Ask the NAP to recheck the BP in 15 minutes","Immediately go assess the client and notify the provider","Document the vital signs and continue other care","Call pharmacy to hold antihypertensive medications"], correct:1, rationale:"Vital sign MEASUREMENT was appropriately delegated, but ASSESSMENT and clinical judgment can NEVER be delegated. BP 88/54 mmHg with pallor and diaphoresis suggests hypoperfusion - possible hemorrhagic shock, cardiogenic shock, or sepsis. Pallor and diaphoresis are signs of sympathetic activation in response to decreased cardiac output. The nurse must immediately go to the bedside: assess airway, breathing, circulation, level of consciousness, skin, and full vital signs. Only after complete assessment can clinical decisions be made. Never delay bedside assessment to recheck delegated results or document first - this constitutes negligence when acute deterioration is suspected." },
+  { id:65, cat:"Priority & Delegation", diff:"Hard", text:"Using ABCDE framework, which post-surgical client needs FIRST priority assessment?", opts:["Client 6 hours post-bowel resection with absent bowel sounds and abdominal distension","Client 1 day post-knee replacement requesting help to the bathroom","Client 2 days post-cholecystectomy with temperature 37.9C and incision tenderness","Client 4 hours post-lobectomy who becomes suddenly agitated with SpO2 dropping to 89%"], correct:3, rationale:"The post-lobectomy client with sudden agitation AND SpO2 of 89% is the highest priority - this represents an acute respiratory emergency. Following thoracic surgery, sudden agitation is a critical early sign of cerebral hypoxia - the brain is exquisitely sensitive to oxygen deprivation. SpO2 of 89% is dangerously below normal (95-100%). Emergency causes include: tension pneumothorax (especially dangerous post-lobectomy), pulmonary embolism, mucus plug, or atelectasis. Airway and breathing take absolute precedence. Bowel distension suggests ileus (important, not immediately life-threatening). Ambulation is routine. Low-grade fever with incision tenderness suggests early wound infection - concerning but not immediately life-threatening." },
+  { id:66, cat:"Priority & Delegation", diff:"Hard", text:"Which task can a nurse appropriately delegate to a NAP for a client with a new colostomy?", opts:["Assessing peristomal skin integrity and documenting findings","Teaching the client how to change the colostomy pouch","Emptying and measuring the colostomy output and recording the amount","Evaluating the client's psychological adjustment to the colostomy"], correct:2, rationale:"Emptying and measuring colostomy output is within the NAP's scope - a routine, non-complex task requiring no clinical judgment. The NAP must be trained for this task and report abnormalities to the RN. Assessment of skin integrity requires nursing judgment to identify complications (peristomal dermatitis, mucocutaneous separation, herniation). Patient teaching requires assessment of learning readiness, individualized instruction, and evaluation of return demonstration - all RN functions. Psychological evaluation requires therapeutic communication skills and clinical assessment. The RIGHT tasks (right task, right circumstance, right person, right direction, right supervision) for delegation must always be applied." },
+  { id:67, cat:"Priority & Delegation", diff:"Hard", text:"An ED triage nurse receives four clients simultaneously. Which requires HIGHEST priority (immediate) triage?", opts:["45-year-old with sudden severe chest pain radiating to left arm, diaphoresis, and nausea","7-year-old with fever 38.9C, ear pain, and crying","30-year-old with sprained ankle, mild swelling, and pain 5/10","60-year-old with chronic back pain 7/10 for 3 weeks"], correct:0, rationale:"Sudden severe chest pain with left arm radiation, diaphoresis, and nausea is the classic STEMI (ST-elevation MI) presentation. Every minute of myocardial ischemia = irreversible cardiomyocyte death. The AHA goal is door-to-balloon time under 90 minutes for PCI. This client requires: immediate cardiac monitoring, IV access, 12-lead ECG within 10 minutes of arrival, aspirin, oxygen if SpO2 below 90%, and urgent cardiology notification. Using Emergency Severity Index (ESI), this is ESI Level 1 - requires immediate life-saving intervention. The other clients represent ESI Level 3 (ear infection, pain managed), Level 4 (sprained ankle), and Level 3 (chronic pain) respectively." },
+  { id:68, cat:"Priority & Delegation", diff:"Hard", text:"A nurse giving a handoff to a covering colleague - which client requires the covering nurse to intervene FIRST?", opts:["Client with heart failure whose urine output has been 40 mL/hr for 2 hours","Client requesting prescribed sleeping pill at 9 PM","Client who pulled out their peripheral IV with a small hematoma","Client newly diagnosed with cancer asking to speak with the chaplain"], correct:0, rationale:"Urine output of 40 mL/hr over 2 consecutive hours is at the lower limit of acceptable renal perfusion (minimum: 30 mL/hr or 0.5 mL/kg/hr). In heart failure, this indicates either worsening cardiac output causing decreased renal perfusion (prerenal oliguria) or overdiuresis - both require urgent provider notification and assessment. The kidneys are the most sensitive early indicator of inadequate cardiac output. The provider must be notified if UO drops below 30 mL/hr or fails to improve. Administering a prescribed sleeping medication is routine scheduled care. A dislodged peripheral IV needs restart but is not life-threatening. Spiritual care is important but not a physiological emergency." },
+  { id:69, cat:"Priority & Delegation", diff:"Hard", text:"A nurse must prioritize discharge education for multiple clients. Which client should receive education FIRST?", opts:["Client with hypertension, stable 3 days, discharged tomorrow morning","Client newly prescribed warfarin being discharged in 2 hours","Client with diabetes needing repeat HbA1c in 3 months","Client who had colonoscopy waiting for biopsy results"], correct:1, rationale:"Discharge education prioritizes: (1) Soonest discharge time, and (2) Greatest risk of harm without adequate education. Warfarin is a HIGH-ALERT medication - one of the top causes of preventable adverse drug events and emergency hospitalizations. This client leaves in 2 hours and MUST understand: INR monitoring schedule, consistent Vitamin K intake, signs of bleeding (blood in urine/stool, unusual bruising, prolonged bleeding), drug interactions (avoid NSAIDs, alcohol), never double a missed dose, and emergency warning signs. Without this education, the client faces simultaneous risks of thromboembolic events (under-anticoagulation) and life-threatening hemorrhage (over-anticoagulation). The hypertensive client can wait until morning." },
+  { id:70, cat:"Priority & Delegation", diff:"Hard", text:"A NAP reports via SBAR: 'Mr. Johnson feels dizzy and short of breath since morning medications 30 minutes ago. His BP was 96/58 before medications.' What is the nurse's FIRST action?", opts:["Review the MAR to identify which medications were given","Go immediately to assess the client's airway, breathing, and current vital signs","Ask the NAP to retake vital signs and report back","Call the provider to request a stat medication review"], correct:1, rationale:"The nurse's FIRST action must ALWAYS be direct client assessment - never delegate assessment or delay it when acute deterioration is suspected. A pre-medication BP of 96/58 with new dizziness and dyspnea strongly suggests medication-induced hypotension from antihypertensives, diuretics, or opioids given without appropriate pre-administration assessment. The nurse must immediately go to the bedside and assess: airway, breathing, circulation, current vital signs, level of consciousness, and skin. Only after completing assessment can the nurse make informed clinical decisions and communicate complete SBAR data to the provider. Reviewing the MAR is important but cannot take priority over immediate bedside assessment of an acutely symptomatic client." },
+
+  // EMERGENCY & CRITICAL THINKING (10)
+  { id:71, cat:"Emergency & Critical Thinking", diff:"Hard", text:"A client returns from cardiac catheterization via the right femoral artery. One hour later: large expanding hematoma at puncture site, right leg cool and pale, client reports right foot numbness. What is the PRIORITY action?", opts:["Apply warm compress to increase circulation to the leg","Apply firm manual pressure to puncture site and call for help immediately","Elevate the right leg above heart level to promote venous return","Administer the prescribed PRN analgesic for discomfort"], correct:1, rationale:"This is vascular compromise following femoral artery catheterization - a limb-threatening emergency. An expanding hematoma = active arterial hemorrhage. The 6 P's of arterial occlusion are present: Pallor, Poikilothermia (coolness), Paresthesia (numbness) - indicating critically reduced arterial blood flow. IMMEDIATE manual pressure must be applied to control hemorrhage while calling for emergency assistance. Failure to control bleeding can result in hemorrhagic shock, arterial thrombosis, limb ischemia requiring amputation, or death. Warming increases blood flow (dangerous with active arterial bleeding). Elevation does not address arterial hemorrhage. Analgesia does not address the vascular emergency. This client needs emergency vascular surgery notification." },
+  { id:72, cat:"Emergency & Critical Thinking", diff:"Hard", text:"15 minutes into a second unit of packed red blood cells, a client develops fever (39.2C), chills, severe flank pain, dark amber urine, and BP drops to 84/52 mmHg. What is the MOST critical nursing action?", opts:["Slow the transfusion and administer antipyretics","STOP the transfusion, maintain IV access with normal saline, and notify provider STAT","Obtain blood cultures and administer broad-spectrum antibiotics","Administer diphenhydramine IV and continue at slower rate"], correct:1, rationale:"This is an Acute Hemolytic Transfusion Reaction (AHTR) - the most immediately life-threatening transfusion reaction, caused by ABO incompatibility. Massive intravascular hemolysis occurs as the immune system destroys donor RBCs. Classic signs: fever, chills, severe flank/back pain (hemoglobin precipitating in kidney tubules), hemoglobinuria (dark urine), hypotension, and risk of DIC. IMMEDIATE action sequence: (1) STOP the transfusion immediately - do NOT slow it, STOP it, (2) Keep IV open with NEW normal saline tubing, (3) Notify provider AND blood bank STAT, (4) Send blood bag and new blood sample to lab, (5) Monitor urine output closely (risk of acute kidney injury), (6) Prepare for IV fluids, vasopressors, dialysis. A febrile non-hemolytic reaction (most common) does NOT cause flank pain, dark urine, or hypotension." },
+  { id:73, cat:"Emergency & Critical Thinking", diff:"Hard", text:"A trauma client in the ED has: absent breath sounds on the LEFT, tracheal deviation to the RIGHT, BP 70/40, distended neck veins, SpO2 82%. What does the nurse suspect and what is the priority intervention?", opts:["Massive hemothorax - prepare for emergency blood transfusion","Tension pneumothorax - prepare for immediate needle decompression","Cardiac tamponade - prepare for pericardiocentesis","Open pneumothorax - prepare to seal the chest wound"], correct:1, rationale:"This is TENSION PNEUMOTHORAX - immediately life-threatening. Air enters the pleural space and cannot escape, progressively compressing the lung and shifting the mediastinum. Classic signs: absent breath sounds IPSILATERAL (same side as pneumothorax - LEFT), tracheal deviation AWAY from the affected side (to the RIGHT, confirming left-sided tension pneumothorax), hypotension (compressed mediastinum impairs cardiac filling), distended neck veins (impaired venous return), and severe hypoxia. This is a CLINICAL DIAGNOSIS - do NOT wait for X-ray. Emergency needle thoracostomy at the 2nd intercostal space, midclavicular line on the LEFT side provides immediate relief by releasing trapped air. Chest tube follows. Cardiac tamponade = Beck's triad (JVD + hypotension + muffled heart sounds) WITHOUT tracheal deviation." },
+  { id:74, cat:"Emergency & Critical Thinking", diff:"Hard", text:"A client with peanut allergy accidentally ingests peanut oil and develops throat tightness, audible stridor, urticaria, and BP 78/44 mmHg within minutes. What is the ABSOLUTE FIRST priority intervention?", opts:["Administer diphenhydramine (Benadryl) 50 mg IV push","Administer epinephrine 1:1000, 0.3-0.5 mg intramuscularly into the anterolateral thigh","Establish two large-bore IV lines and begin aggressive fluid resuscitation","Apply oxygen via non-rebreather mask at 15 L/min"], correct:1, rationale:"This is anaphylactic shock - severe systemic allergic reaction with laryngeal edema (stridor, throat tightness), distributive shock (BP 78/44), and urticaria. EPINEPHRINE is the ONLY first-line treatment and must be given IMMEDIATELY - IM into the anterolateral thigh (fastest absorption). Epinephrine works via: Alpha-1 stimulation (vasoconstriction - raises BP, reduces laryngeal edema), Beta-1 stimulation (increases HR and cardiac output), Beta-2 stimulation (bronchodilation - opens the airway). Every minute of delay in epinephrine increases mortality. Diphenhydramine is SECOND-LINE - blocks histamine receptors but does NOT reverse airway edema or shock. IV access, fluids, and oxygen are important CONCURRENT treatments but epinephrine saves the life. Call for help simultaneously." },
+  { id:75, cat:"Emergency & Critical Thinking", diff:"Hard", text:"A sepsis client has: temp 39.8C, HR 124, BP 88/56, RR 28, SpO2 91%, lactate 4.2 mmol/L, WBC 22,000. The Hour-1 Sepsis Bundle is ordered. Which intervention should the nurse perform FIRST?", opts:["Begin broad-spectrum IV antibiotics immediately","Obtain blood cultures from two separate sites BEFORE starting antibiotics","Administer 30 mL/kg IV crystalloid fluid bolus","Insert urinary catheter to monitor hourly output"], correct:1, rationale:"Per the Surviving Sepsis Campaign Hour-1 Bundle, BLOOD CULTURES x2 must be obtained BEFORE antibiotics to preserve culture yield and identify the causative organism for targeted therapy. However, blood cultures must NOT delay antibiotics beyond 1 hour of sepsis recognition - obtain cultures in under 45 minutes then start antibiotics immediately. The complete Hour-1 Bundle: (1) Measure lactate - done (4.2 = tissue hypoperfusion = septic shock), (2) Blood cultures x2 BEFORE antibiotics, (3) Broad-spectrum IV antibiotics within 1 hour, (4) 30 mL/kg IV crystalloid for hypotension OR lactate above 4, (5) Vasopressors if hypotension persists after fluid resuscitation. A lactate above 4 mmol/L indicates septic shock with significantly elevated mortality without immediate intervention." },
+  { id:76, cat:"Emergency & Critical Thinking", diff:"Hard", text:"A nurse finds an unresponsive client with no pulse. Resuscitation begins. What is the correct compression-to-ventilation ratio for SINGLE-rescuer adult CPR?", opts:["15 compressions : 2 ventilations","30 compressions : 2 ventilations","5 compressions : 1 ventilation","Continuous compressions only with no ventilations"], correct:1, rationale:"AHA guidelines for single-rescuer adult CPR specify 30:2 compression-to-ventilation ratio. High-quality chest compressions are the foundation: rate 100-120/min, depth at least 5 cm (2 inches) but not exceeding 6 cm, allow COMPLETE chest recoil between compressions (critical - prevents impaired venous return), minimize interruptions to less than 10 seconds. Compressions generate approximately 25-30% of normal cardiac output - enough to maintain brain and coronary perfusion. The 30:2 ratio balances coronary perfusion pressure (which builds with compressions) against ventilation needs. For 2-rescuer adult CPR: same 30:2 ratio. For infants and children with 2 rescuers: 15:2 ratio. Get AED as soon as possible - early defibrillation is the most effective intervention for shockable rhythms." },
+  { id:77, cat:"Emergency & Critical Thinking", diff:"Hard", text:"A client receiving IV vancomycin develops sudden flushing and erythema of the face, neck, and upper torso, hypotension (BP 76/48), and wheezing during infusion. The nurse stops the infusion. What is the correct interpretation and next action?", opts:["This is anaphylaxis - administer epinephrine IM immediately","This is Red Man Syndrome - administer diphenhydramine IV; restart at slower rate after resolution","This is a septic reaction - obtain blood cultures and notify provider","This is a hypertensive crisis - administer IV antihypertensives"], correct:1, rationale:"Red Man Syndrome (RMS) is a rate-dependent infusion reaction to vancomycin caused by NON-immune (non-IgE-mediated) mast cell degranulation and histamine release. Characteristic features: flushing/erythema of the face, neck, and upper torso (the classic 'red man' distribution), pruritus, and in severe cases hypotension and bronchospasm. Management: STOP the infusion, administer diphenhydramine (antihistamine), and after symptoms fully resolve, restart at a slower rate (infuse over at least 60-90 minutes) with or without premedication. Distinguished from TRUE anaphylaxis by: characteristic distribution pattern, direct rate relationship, and non-IgE mechanism. If severe with laryngeal edema or cardiovascular collapse refractory to antihistamines, epinephrine may be needed. Importantly, RMS does NOT represent a vancomycin allergy - the drug can be used again with slower infusion." },
+  { id:78, cat:"Emergency & Critical Thinking", diff:"Hard", text:"A ventilator high-pressure alarm sounds in the ICU. The client appears visually distressed and SpO2 drops to 88%. What should the nurse do FIRST?", opts:["Silence the alarm and continue monitoring","Manually ventilate with a bag-valve-mask and call for help","Increase the FiO2 on the ventilator to 100%","Suction the endotracheal tube immediately"], correct:1, rationale:"When a ventilator alarm sounds with client respiratory distress and desaturation: DISCONNECT the client from the ventilator and begin MANUAL ventilation with a bag-valve-mask (BVM) immediately. This principle - 'when in doubt, bag the client' - ensures oxygen delivery regardless of the ventilator malfunction. Common causes of high-pressure alarms: kinked or occluded ET tube, bronchospasm, pneumothorax, mucus plug, client biting the tube, or coughing. Manual ventilation lets the nurse FEEL resistance (obstruction) vs. easy compliance (ventilator circuit problem). While manually ventilating: call for help, assess breath sounds bilaterally, check for tube displacement, check tube patency, and troubleshoot the ventilator. Prepare to suction if obstruction is suspected. Never silence an alarm before assessing the client - alarms exist to protect lives." },
+  { id:79, cat:"Emergency & Critical Thinking", diff:"Hard", text:"A dialysis-dependent client who missed two sessions has: potassium 6.8 mEq/L, ECG showing peaked T waves and widening QRS. What is the IMMEDIATE priority intervention?", opts:["Prepare the client for emergency hemodialysis","Administer sodium polystyrene sulfonate (Kayexalate) orally as ordered","Administer IV calcium gluconate as ordered","Restrict all potassium-containing foods and fluids"], correct:2, rationale:"Potassium 6.8 mEq/L with ECG changes (peaked T waves, widening QRS) = LIFE-THREATENING hyperkalemia with cardiac toxicity. The IMMEDIATE priority is IV CALCIUM GLUCONATE. It does NOT lower potassium but acts within 1-3 minutes to STABILIZE THE CARDIAC MEMBRANE - preventing fatal ventricular fibrillation. Think of it as 'cardiac bodyguard - buys time.' Treatment sequence for severe hyperkalemia with ECG changes: (1) IV Calcium gluconate FIRST - cardiac membrane stabilization, (2) IV insulin + dextrose - drives K+ into cells (15-30 min), (3) IV sodium bicarbonate - drives K+ intracellularly, (4) Albuterol nebulization - drives K+ intracellularly, (5) Kayexalate/patiromer - removes K+ from body (hours to work - too slow for emergency), (6) Emergency hemodialysis - definitive removal. Kayexalate works over many hours - appropriate as adjunct but NOT as the immediate priority when the heart is at risk." },
+  { id:80, cat:"Emergency & Critical Thinking", diff:"Hard", text:"A nurse finds a client experiencing a generalized tonic-clonic seizure in bed. What is the nurse's FIRST priority action?", opts:["Restrain the client's limbs to prevent injury","Turn the client to a lateral (side-lying) position and protect the head","Insert an oral airway device to maintain the airway","Give the client water to prevent aspiration"], correct:1, rationale:"During an active generalized tonic-clonic seizure, priority interventions in order: (1) STAY with the client and call for help, (2) Turn to LATERAL position - most critical; prevents aspiration of secretions/vomit by using gravity to drain fluids away from the airway (3) Protect the head - place a pillow or use hands to prevent traumatic brain injury from the bed rails, (4) Remove or pad nearby objects, (5) Loosen constrictive clothing. NEVER: restrain limbs (causes fractures and muscle tears), insert anything into the mouth (causes broken teeth and nurse injury - this is a myth), give fluids. Time the seizure - if more than 5 minutes, prepare IV benzodiazepine (lorazepam). Status epilepticus (seizure more than 30 minutes or recurrent without recovery) is a life-threatening medical emergency requiring immediate IV anticonvulsant therapy. Document all seizure characteristics, duration, and post-ictal state." },
+
+  // ETHICAL & LEGAL (10)
+  { id:81, cat:"Ethical & Legal", diff:"Hard", text:"A competent adult with terminal cancer refuses further chemotherapy stating 'I want to die at home peacefully.' The adult children demand the nurse 'do something' to continue treatment. What is the nurse's MOST appropriate action?", opts:["Contact the provider to restart chemotherapy to maintain family harmony","Respect the client's decision and advocate for the client's right to refuse treatment","Ask the chaplain to counsel the family until they agree to continue treatment","Involve hospital security to remove the family from the room"], correct:1, rationale:"This involves the foundational ethical principle of AUTONOMY - a competent adult's absolute right to make their own healthcare decisions, including refusal of treatment. Informed refusal is as legally and ethically valid as informed consent. The nurse's primary duty is to the CLIENT, not the family. Nursing actions: (1) Confirm the client understands the consequences of refusal - this IS informed refusal, (2) Document the client's wishes clearly and thoroughly, (3) Notify the provider, (4) Facilitate a compassionate family meeting to help them understand and process grief, (5) Consult palliative care, social work, and chaplaincy. The family's wishes, however emotionally understandable, do NOT override a competent client's decisions. Forcing treatment would constitute assault and battery. The nurse's role is client advocate - even when the advocacy is difficult." },
+  { id:82, cat:"Ethical & Legal", diff:"Hard", text:"A 16-year-old presents to the ED requesting treatment for an STI, pleading not to tell their parents. What is the MOST appropriate nursing action?", opts:["Call the parents immediately as the client is a minor requiring parental consent","Refuse to treat the client without parental consent","Treat the client, as most jurisdictions allow minors to consent to STI treatment without parental notification","Notify child protective services as this may indicate sexual abuse"], correct:2, rationale:"In virtually all U.S. states, minors have the LEGAL RIGHT to consent to STI diagnosis and treatment WITHOUT parental consent or notification. This statutory exception exists because requiring parental consent creates a barrier to treatment, increases STI transmission in the community, and recognizes the minor's privacy interest in sensitive health matters. Other areas where minors typically have independent consent rights: contraception, pregnancy-related care, substance abuse treatment, and mental health services (varies by jurisdiction). The nurse should: provide compassionate, non-judgmental care, treat the STI, provide comprehensive health education including prevention and partner notification services. Seeking STI treatment alone does NOT constitute evidence of sexual abuse requiring mandatory reporting - if there were specific indicators of abuse or coercion, mandatory reporting would apply." },
+  { id:83, cat:"Ethical & Legal", diff:"Hard", text:"A nurse discovers a colleague has been administering half the prescribed opioid dose to clients and keeping the remaining medication. The nurse should FIRST:", opts:["Confront the colleague privately and give them a chance to stop","Report to the nurse manager and document the incident immediately","Ignore it - it is not the nurse's responsibility to monitor colleagues","Discuss with other staff to see if they have noticed the same behavior"], correct:1, rationale:"Opioid diversion is: (1) A serious CRIMINAL offense, (2) A PATIENT SAFETY issue (clients receive inadequate pain management - constitutes patient abandonment and negligence), (3) A NURSING LICENSE violation. This is NOT a situation for private confrontation first. The nurse has both a LEGAL and ETHICAL obligation to report IMMEDIATELY to the nurse manager and complete an incident report. Evidence must be preserved. The facility investigation will involve pharmacy, administration, likely the DEA, and State Board of Nursing. The diverting nurse needs substance use disorder intervention - reporting IS the compassionate action. Discussing with other staff before reporting constitutes gossip and delays the mandatory reporting process. Failing to report can make the bystander nurse legally liable as well. Most nursing boards impose more severe consequences for concealing misconduct than for the original offense." },
+  { id:84, cat:"Ethical & Legal", diff:"Hard", text:"A client asks the nurse to witness their last will and testament. What is the nurse's BEST action?", opts:["Witness the will - it is a kind gesture to help the client","Decline to witness the will - nurses should avoid witnessing legal documents for their clients","Witness only if the client has a terminal diagnosis","Check facility policy first then decide"], correct:1, rationale:"Nurses should NOT witness a client's will or other legal documents. Critical reasons: (1) CONFLICT OF INTEREST - if the will is contested, the nurse may be called as a legal witness to testify about the client's mental competency at signing, placing the nurse in a professionally compromised position; (2) UNDUE INFLUENCE - the therapeutic nurse-client relationship could be legally construed as undue influence over the vulnerable client; (3) LEGAL RISK - some jurisdictions automatically void bequests made to caregivers or persons who witness a will; (4) SCOPE - witnessing legal documents is not within the nurse's professional role. The nurse should: decline politely and professionally, explain the professional boundary without being dismissive, and HELP the client access proper resources - notary public, hospital social worker, or legal counsel. Supporting the client's right to execute their legal affairs through appropriate channels IS the nurse's role." },
+  { id:85, cat:"Ethical & Legal", diff:"Hard", text:"A competent Jehovah's Witness client with a hemoglobin of 4.2 g/dL from life-threatening hemorrhage refuses a blood transfusion. The provider orders emergency transfusion. What is the nurse's MOST appropriate action?", opts:["Administer the blood transfusion - saving life takes precedence over religious beliefs","Withhold the transfusion and respect the competent client's informed refusal","Ask the family for consent to override the client's decision","Give a small amount of blood and document the client's refusal to minimize legal liability"], correct:1, rationale:"A competent adult's right to refuse treatment - including life-saving treatment - on religious grounds is a constitutionally protected right. This is an extraordinarily difficult ethical situation, but the law and nursing ethics are unambiguous: a competent adult's informed refusal MUST be respected even if it results in death. The nurse must: (1) CONFIRM competency and that refusal is truly informed (client understands they may die), (2) Document the client's decision comprehensively with provider cosignature, (3) Notify the provider and hospital ethics committee, (4) Explore ALL bloodless alternatives (erythropoietin, IV iron, volume expanders, cell salvage surgery, hyperbaric oxygen), (5) Involve chaplaincy and provide full psychosocial support, (6) Continue ALL other appropriate care. The family cannot override a competent client's decision. Overriding this refusal = assault, battery, and civil rights violation. This is a nationally significant and tested NCLEX concept." },
+  { id:86, cat:"Ethical & Legal", diff:"Hard", text:"A nurse accidentally administers twice the prescribed metoprolol dose. The client's vital signs are currently stable. What is the nurse's IMMEDIATE obligation?", opts:["Monitor the client closely and document nothing unless symptoms develop","Notify the provider immediately, document the error fully, and complete an incident report","Ask a colleague to administer a 'correction dose' in the MAR","Notify the family and apologize before informing the provider"], correct:1, rationale:"Medication errors require immediate, transparent, and complete disclosure. The nurse MUST: (1) IMMEDIATELY assess for adverse effects of double metoprolol (severe bradycardia, AV heart block, hypotension, bronchospasm - especially dangerous in asthma/COPD/heart failure), (2) Notify the provider immediately with complete SBAR: drug, dose administered, dose prescribed, time, current vital signs, and client status, (3) Follow provider orders for monitoring and treatment (e.g., atropine for bradycardia), (4) Document the error accurately and completely in the medical record, (5) Complete an incident/occurrence report per facility policy, (6) Notify the nurse manager. NEVER alter, omit, or falsify the MAR - this constitutes fraud and is a criminal offense. Transparency in error reporting is a professional obligation and drives system improvements protecting future clients. Most Nursing Boards treat concealment of errors MORE severely than the errors themselves." },
+  { id:87, cat:"Ethical & Legal", diff:"Hard", text:"A caller identifies as the client's employer and requests the client's diagnosis and prognosis to 'make workplace accommodations.' What should the nurse do?", opts:["Provide the information since workplace accommodation is a legitimate need","Obtain the client's written authorization before releasing any information","Tell the employer to contact the client's physician directly","Provide only general information without mentioning the specific diagnosis"], correct:1, rationale:"This is a direct HIPAA (Health Insurance Portability and Accountability Act) Privacy Rule situation. Protected Health Information (PHI) - including diagnosis, treatment, prognosis, or ANY identifiable health information - CANNOT be released to ANY third party, including employers, without the client's explicit WRITTEN authorization. Verbal permission is insufficient. The employer's stated reason (workplace accommodation) does NOT create a HIPAA exception - legitimate accommodation processes use specific legal forms through occupational health channels. The nurse must: politely decline to confirm or deny the client's presence, explain that patient privacy laws prevent disclosure without written authorization, and direct the employer to contact the client directly. Violation of HIPAA can result in: civil penalties up to $250,000 per violation, criminal prosecution, nursing license revocation, and institutional fines." },
+  { id:88, cat:"Ethical & Legal", diff:"Hard", text:"A client with dementia lacking decision-making capacity is admitted without an advance directive. Who has legal authority to provide informed consent for emergency surgery?", opts:["The attending physician may consent on the client's behalf in an emergency","The nurse caring for the client can consent as the patient advocate","The client's next-of-kin or legally appointed healthcare surrogate per the state hierarchy","Any hospital administrator can provide consent for incapacitated clients"], correct:2, rationale:"When a client lacks decision-making capacity WITHOUT an advance directive, consent comes from the legally designated SURROGATE DECISION-MAKER following a legally established hierarchy (varies by state): (1) Court-appointed legal guardian, (2) Healthcare proxy/durable power of attorney for healthcare, (3) Spouse/domestic partner, (4) Adult children (majority agreement), (5) Parents, (6) Adult siblings. The surrogate applies: SUBSTITUTED JUDGMENT standard ('What would this client have wanted?') if client's wishes are known, or BEST INTEREST standard ('What is objectively best for this client?') if wishes are unknown. In a TRUE life-threatening emergency with NO available surrogate, emergency IMPLIED CONSENT doctrine allows treatment to proceed (law presumes a reasonable person would consent to emergency life-saving treatment). Nurses, physicians outside emergency doctrine, and administrators CANNOT consent on behalf of incapacitated clients." },
+  { id:89, cat:"Ethical & Legal", diff:"Hard", text:"During a nursing assessment, a client confides they have been physically abusing their elderly parent who lives with them. The nurse should FIRST:", opts:["Promise confidentiality to maintain the therapeutic relationship","Confront the client about the moral wrongness of elder abuse","Report the suspected elder abuse to Adult Protective Services immediately","Discuss the situation with the ethics committee before taking action"], correct:2, rationale:"All healthcare professionals are MANDATORY REPORTERS for elder abuse, child abuse, domestic violence, and certain communicable diseases - legal obligations that OVERRIDE the general duty of confidentiality. The nurse must report to Adult Protective Services (APS) IMMEDIATELY. Actual proof is NOT required - reasonable SUSPICION is sufficient and required for reporting. Failing to report is a CRIMINAL OFFENSE in most jurisdictions. The nurse should: (1) Report to APS immediately, (2) Notify the nurse manager and social work, (3) Document the disclosure and the report objectively, (4) Continue providing compassionate, non-judgmental care to both the client and ensure the victim is protected. The therapeutic relationship does NOT include absolute confidentiality - nurses must inform clients at the outset that certain disclosures require mandatory reporting. The ethics committee is not needed before reporting a clear mandatory reporting situation. This is a federal and state legal obligation." },
+  { id:90, cat:"Ethical & Legal", diff:"Hard", text:"Before performing a procedure, a nurse notices the consent form is signed but the client says 'Wait - what exactly are you going to do to me? Nobody explained anything.' What is the MOST appropriate action?", opts:["Proceed - the consent form is already signed","Explain the procedure and proceed once the client seems comfortable","Stop, do not perform the procedure, and notify the provider that the client requires further explanation","Ask the charge nurse to co-sign to validate the procedure"], correct:2, rationale:"A SIGNED CONSENT FORM is NOT the same as VALID INFORMED CONSENT. Informed consent is a PROCESS, not a document. Valid consent requires: (1) Decision-making CAPACITY, (2) ADEQUATE INFORMATION - nature of the procedure, benefits, risks, alternatives, and consequences of refusal, (3) COMPREHENSION - client understands the information, (4) VOLUNTARINESS - no coercion. The client's statement that 'nobody explained anything' indicates the consent PROCESS was not completed, rendering the signed form LEGALLY INVALID. The NURSE's role is NOT to obtain informed consent (that is the PROVIDER's legal responsibility) but to ACT AS THE CLIENT'S ADVOCATE. The nurse must STOP the procedure and notify the provider to return and properly inform the client. Proceeding would constitute BATTERY (unauthorized touching). Partially explaining does not substitute for the provider's informed consent obligation. Protecting the client's rights is the nurse's primary advocacy function." },
+
+  // SATA - SELECT ALL THAT APPLY (10)
+  { id:91, type:"SATA", cat:"SATA", diff:"Hard", text:"A nurse is assessing for signs and symptoms of DIGOXIN TOXICITY. Which manifestations should the nurse expect to find? (Select ALL that apply)", opts:["Bradycardia (heart rate below 60 bpm)","Visual disturbances such as seeing yellow-green halos around lights","Nausea, vomiting, and anorexia","Hypertension (elevated blood pressure)","Confusion and disorientation"], correct:[0,1,2,4], rationale:"Digoxin toxicity manifestations: A) BRADYCARDIA - digoxin enhances vagal tone, slowing the SA and AV nodes; heart rates below 60 bpm and progressive heart blocks are classic signs of toxicity; B) VISUAL DISTURBANCES - yellow-green halos (xanthopsia) around lights due to digoxin's direct effect on retinal cones; classic and highly tested; C) GI SYMPTOMS - nausea, vomiting, and anorexia are often the EARLIEST signs, occurring via direct GI irritation and CNS stimulation of the medullary vomiting center; E) CNS EFFECTS - confusion, disorientation, fatigue, and headache from direct CNS effects. HYPERTENSION (D) is INCORRECT - digoxin causes bradycardia and hypotension in toxicity, not hypertension. High-risk groups: hypokalemia (most important - low K+ increases digoxin binding to Na-K-ATPase), hypomagnesemia, renal insufficiency (reduced elimination), hypothyroidism. Therapeutic level: 0.5-2.0 ng/mL. Antidote: Digibind (digoxin-specific antibody fragments) for severe toxicity." },
+  { id:92, type:"SATA", cat:"SATA", diff:"Hard", text:"A nurse is planning care for a client with INCREASED INTRACRANIAL PRESSURE (ICP). Which interventions are appropriate? (Select ALL that apply)", opts:["Elevate head of bed 30-45 degrees with head in neutral alignment","Cluster nursing activities to allow extended rest periods between interventions","Administer prescribed hypotonic IV fluids such as D5W","Avoid suctioning for longer than 10 seconds per pass","Maintain a quiet, low-stimulation environment"], correct:[0,1,3,4], rationale:"Appropriate ICP management: A) HOB 30-45 degrees with NEUTRAL HEAD ALIGNMENT - promotes cerebral venous drainage via gravity; critical: head must remain neutral (no neck flexion, rotation, or extension) as these positions kink the jugular veins and dramatically increase ICP; B) CLUSTER CARE - activities like suctioning, turning, bathing, and assessment transiently spike ICP; clustering care allows ICP to normalize between interventions, preventing cumulative dangerous spikes; D) LIMIT SUCTION TO 10 SECONDS - prolonged suctioning causes hypoxia and coughing (both raise ICP significantly); hyperoxygenate before and after suctioning; E) QUIET ENVIRONMENT - stimulation activates the sympathetic nervous system and raises ICP; dim lights, minimize noise, limit visitors. HYPOTONIC IV FLUIDS (C) are CONTRAINDICATED - D5W becomes hypotonic once glucose is metabolized, causing osmotic fluid shift INTO brain cells (worsening cerebral edema and ICP). Use isotonic normal saline or hypertonic saline (to draw fluid OUT of brain cells)." },
+  { id:93, type:"SATA", cat:"SATA", diff:"Hard", text:"A nurse is providing discharge teaching to a client newly prescribed WARFARIN (Coumadin). Which instructions should be included? (Select ALL that apply)", opts:["Keep Vitamin K-containing food intake CONSISTENT - do not suddenly increase or decrease it","Use a soft toothbrush and electric razor to minimize bleeding risk","Take ibuprofen (Advil) or aspirin for mild pain","Report any unusual bruising, blood in urine or stool, or prolonged bleeding immediately","Wear a medical alert bracelet identifying warfarin use"], correct:[0,1,3,4], rationale:"Warfarin education must include: A) CONSISTENT VITAMIN K INTAKE - Vitamin K is warfarin's antagonist; suddenly increasing Vitamin K (leafy greens) decreases INR (increases clot risk); suddenly decreasing it increases INR (increases bleed risk); teach clients to KEEP INTAKE CONSISTENT, not to avoid Vitamin K entirely; B) SOFT TOOTHBRUSH AND ELECTRIC RAZOR - warfarin impairs clotting; minimize trauma to mucous membranes and skin to prevent excessive bleeding; D) REPORT BLEEDING SIGNS IMMEDIATELY - warfarin has a narrow therapeutic window; dangerous hemorrhage (intracranial, GI, retroperitoneal) requires emergency reversal with Vitamin K and/or FFP or 4-factor PCC; E) MEDICAL ALERT ID - critical in emergencies so providers know to reverse anticoagulation if needed. Ibuprofen and aspirin (C) are CONTRAINDICATED - NSAIDs inhibit platelet aggregation AND cause GI mucosal damage, creating catastrophic hemorrhage risk. Instruct clients to use ACETAMINOPHEN (Tylenol) for mild pain relief instead." },
+  { id:94, type:"SATA", cat:"SATA", diff:"Hard", text:"A nurse is assessing a client for manifestations of HYPOGLYCEMIA (blood glucose below 70 mg/dL). Which findings are expected? (Select ALL that apply)", opts:["Diaphoresis (cold, clammy sweating)","Flushed, dry, warm skin","Tremors and shakiness","Confusion and difficulty concentrating","Tachycardia and palpitations"], correct:[0,2,3,4], rationale:"Hypoglycemia manifestations result from TWO mechanisms: (1) SYMPATHETIC/ADRENERGIC RESPONSE - as glucose drops, epinephrine is released causing: A) Cold, clammy DIAPHORESIS (sympathetic activation), C) TREMORS/shakiness (epinephrine effect on muscles), E) TACHYCARDIA and palpitations (cardiac stimulation), pallor, anxiety, and hunger; (2) NEUROGLYCOPENIC SYMPTOMS from brain glucose deprivation: D) CONFUSION, difficulty concentrating, slurred speech, headache; if untreated progresses to seizures, unconsciousness, and death. FLUSHED, DRY, WARM SKIN (B) is a classic sign of HYPERGLYCEMIA (DKA/HHS) - dehydration causes dry skin and osmotic diuresis; warm/flushed from vasodilation and possible infection. Classic nursing memory aid: COLD AND CLAMMY = NEED SOME CANDY (hypoglycemia); HOT AND DRY = SUGAR IS HIGH (hyperglycemia). Treatment: Rule of 15 (15-20g fast-acting carbohydrate, recheck in 15 min) for conscious clients; IV dextrose 50% or IM glucagon for unconscious clients." },
+  { id:95, type:"SATA", cat:"SATA", diff:"Hard", text:"A nurse is caring for a client with active PULMONARY TUBERCULOSIS (TB). Which actions are appropriate? (Select ALL that apply)", opts:["Place in a negative-pressure airborne infection isolation room","Wear an N95 respirator when entering the client's room","Instruct client to wear a surgical mask when leaving their room for procedures","Initiate standard precautions only as TB is transmitted by droplets","Educate the client that TB treatment requires 6-9 months of combination therapy"], correct:[0,1,2,4], rationale:"Active pulmonary TB requires AIRBORNE PRECAUTIONS because Mycobacterium tuberculosis transmits via airborne DROPLET NUCLEI - tiny particles (1-5 microns) that remain suspended in air for hours and travel distances greater than 3 feet (unlike larger droplets): A) NEGATIVE-PRESSURE ISOLATION - air flows INTO the room and is exhausted outside or through HEPA filters, preventing contamination of hallways; B) N95 RESPIRATOR - staff must wear a fit-tested N95 or PAPR; regular surgical masks do NOT filter airborne particles and are insufficient for staff protection; C) SURGICAL MASK FOR CLIENT - reduces (but does not eliminate) droplet nuclei release when transporting outside the room; the client cannot use N95 if breathless; E) LONG-TERM COMBINATION THERAPY - RIPE regimen (Rifampin, Isoniazid, Pyrazinamide, Ethambutol) for 6-9 months prevents resistance and ensures complete eradication. STANDARD PRECAUTIONS ONLY (D) = INCORRECT and DANGEROUS - this is a classic NCLEX distractor." },
+  { id:96, type:"SATA", cat:"SATA", diff:"Hard", text:"A nurse is assessing a client 4 hours AFTER ABDOMINAL SURGERY. Which findings require IMMEDIATE provider notification? (Select ALL that apply)", opts:["BP changed from 124/78 to 88/52 mmHg over 30 minutes","Urine output of 25 mL over the past hour","Pain rated 6/10, controlled with ordered analgesics","Abdominal dressing saturated with bright red blood","Temperature of 37.4°C"], correct:[0,1,3], rationale:"Immediate notification required for: A) ACUTE BP DROP - MAP dropped significantly over 30 minutes suggesting internal hemorrhage, third-spacing of fluid, or cardiogenic cause; early recognition of shock is critical as the body compensates initially, masking severity; hemodynamic instability post-abdominal surgery requires immediate assessment; B) URINE OUTPUT 25 mL/HR - below minimum acceptable 30 mL/hr (0.5 mL/kg/hr); oliguria post-operatively indicates hypovolemia, inadequate cardiac output causing renal hypoperfusion, or acute kidney injury; kidneys are the most sensitive early indicators of inadequate perfusion; D) DRESSING SATURATED WITH BRIGHT RED BLOOD - fresh arterial or venous hemorrhage at the surgical site; requires immediate manual pressure and surgical evaluation; risk of hypovolemic shock and return to OR. Pain 6/10 controlled with analgesics (C) is EXPECTED post-operatively - does not require emergency notification. Temperature 37.4°C (E) is NORMAL - physiological low-grade fever in first 24-48 hours is an expected inflammatory response to surgical trauma (Wind: atelectasis occurs in first 48 hours)." },
+  { id:97, type:"SATA", cat:"SATA", diff:"Hard", text:"A nurse is preparing to administer a BLOOD TRANSFUSION. Which actions reflect correct nursing practice? (Select ALL that apply)", opts:["Verify blood product with another RN at bedside using two client identifiers","Use Y-type blood administration set with 0.9% normal saline as priming solution","Use Y-type blood administration set with Lactated Ringer's solution","Remain with the client for the first 15 minutes monitoring vital signs","Administer blood through same IV line as IV antibiotics to save time"], correct:[0,1,3], rationale:"Correct blood transfusion practice: A) TWO-RN VERIFICATION - REQUIRED; two licensed RNs independently verify at the bedside: client name, medical record number (two identifiers), ABO/Rh blood type, unit number, expiration date, and crossmatch compatibility; this prevents the most fatal errors; B) 0.9% NORMAL SALINE ONLY - isotonic NS is the ONLY compatible IV solution; NS prevents hemolysis from osmotic incompatibility; D) MONITOR FIRST 15 MINUTES - 90% of serious transfusion reactions (acute hemolytic, febrile, allergic, anaphylactic) occur within the first 15 minutes; vital signs before initiation, at 15 minutes, and then per protocol. LACTATED RINGER'S (C) = CONTRAINDICATED - calcium in LR chelates the citrate anticoagulant in blood products, causing clotting in the tubing. IV ANTIBIOTICS IN SAME LINE (E) = CONTRAINDICATED - no medications should be piggy-backed or co-administered through blood transfusion lines; incompatibilities can cause hemolysis; use a separate IV site." },
+  { id:98, type:"SATA", cat:"SATA", diff:"Hard", text:"A client at 34 weeks gestation has BP 158/104 mmHg, severe frontal headache, visual disturbances, and 3+ pitting edema — SEVERE PREECLAMPSIA. Which nursing interventions are appropriate? (Select ALL that apply)", opts:["Place client in quiet, darkened room to reduce stimulation","Prepare to administer magnesium sulfate IV as ordered","Monitor urine output and report output less than 30 mL/hr to provider","Encourage oral fluid intake to maintain hydration","Assess deep tendon reflexes and respiratory rate frequently"], correct:[0,1,2,4], rationale:"Severe preeclampsia management: A) QUIET, DARK ENVIRONMENT - photophobia and phonophobia are common; environmental stimulation can trigger eclamptic seizures; minimize noise, dim lights, limit visitors; B) MAGNESIUM SULFATE IV - drug of choice for seizure prophylaxis in severe preeclampsia; blocks NMDA receptors and reduces neuromuscular excitability; therapeutic range: 4-7 mEq/L; antidote CALCIUM GLUCONATE must be at bedside; C) MONITOR URINE OUTPUT - preeclampsia causes renal vasospasm and reduced GFR; oliguria (less than 30 mL/hr) indicates critical renal compromise requiring immediate provider notification; E) DTR AND RESPIRATORY MONITORING - hyperreflexia indicates worsening neurological involvement and seizure risk; LOSS of patellar reflex indicates magnesium toxicity; RR below 12 = HOLD magnesium, give calcium gluconate. ENCOURAGE ORAL FLUIDS (D) = INCORRECT - IV fluid management in preeclampsia is CAREFULLY TITRATED (typically 100-125 mL/hr) to avoid pulmonary edema, which is a major life-threatening complication. Encouraging oral fluids risks dangerous fluid overload." },
+  { id:99, type:"SATA", cat:"SATA", diff:"Hard", text:"A nurse is teaching a client starting LISINOPRIL (ACE inhibitor) for hypertension. Which teaching points should be included? (Select ALL that apply)", opts:["Report a persistent dry cough to the provider - this is a known side effect","Take potassium supplements daily to prevent electrolyte imbalances","Avoid NSAIDs such as ibuprofen as they reduce effectiveness and worsen kidney function","Rise slowly from sitting or lying positions to prevent dizziness","Do not stop taking the medication abruptly without consulting the provider"], correct:[0,2,3,4], rationale:"ACE inhibitor (lisinopril) client education: A) DRY COUGH - ACE inhibitors block bradykinin degradation; bradykinin accumulation irritates airways causing a persistent, dry, hacking cough in 10-20% of clients (more common in women and Asian clients); if intolerable, switch to ARB (e.g., losartan/valsartan); C) AVOID NSAIDs - NSAIDs cause sodium and water retention (blunting the antihypertensive effect) and reduce renal blood flow, potentially causing acute kidney injury in combination with ACE inhibitor-induced efferent arteriole dilation; D) ORTHOSTATIC PRECAUTIONS - ACE inhibitors cause vasodilation; postural hypotension is a significant fall risk, especially in older adults; rise slowly, dangle legs before standing; E) NO ABRUPT DISCONTINUATION - stopping antihypertensives suddenly causes rebound hypertension and increases risk of stroke, MI, and hypertensive emergency. POTASSIUM SUPPLEMENTS (B) = CONTRAINDICATED - ACE inhibitors INCREASE serum potassium by blocking angiotensin II (which normally promotes aldosterone-mediated potassium excretion); adding potassium supplements risks LIFE-THREATENING HYPERKALEMIA. Monitor potassium and renal function (creatinine, BUN) regularly." },
+  { id:100, type:"SATA", cat:"SATA", diff:"Hard", text:"A nurse is providing discharge teaching for a client with HEART FAILURE (HFrEF). Which instructions should be included? (Select ALL that apply)", opts:["Weigh yourself every morning after urinating, before eating - report gain of more than 2 lbs/day or 5 lbs/week","Restrict dietary sodium to less than 2,000 mg per day","Drink at least 3 liters of water daily to stay well hydrated","Take prescribed diuretics in the morning to prevent nighttime urination","Seek emergency care for sudden weight gain, increased dyspnea, or worsening edema"], correct:[0,1,3,4], rationale:"Heart failure discharge education: A) DAILY MORNING WEIGHTS - the most sensitive early indicator of fluid retention; 1 liter of fluid = approximately 1 kg / 2.2 lbs of weight gain; a gain of 2 lbs in one day or 5 lbs in one week indicates fluid accumulation BEFORE dyspnea worsens - early intervention prevents hospitalization and is the cornerstone of heart failure self-management; B) SODIUM RESTRICTION below 2,000 mg/day - sodium causes water retention, increasing preload and worsening pulmonary congestion; read ALL food labels; D) MORNING DIURETICS - peak diuresis occurs during waking hours, preventing nocturia (nighttime urination) that disrupts sleep and increases fall risk in older adults; E) EMERGENCY WARNING SIGNS - sudden weight gain, worsening dyspnea, orthopnea (inability to lie flat), paroxysmal nocturnal dyspnea, and increasing edema indicate acute decompensated heart failure. DRINK 3 LITERS DAILY (C) = DANGEROUS AND INCORRECT - most heart failure clients have a FLUID RESTRICTION of 1.5-2 liters per day; excessive fluid intake is a LEADING CAUSE of heart failure readmission and pulmonary edema. This is a critical and commonly tested patient teaching point." },
 ];
 const PLANS = [
   { name:"Basic", naira:"₦5,000", usd:"$12", mo:"/month", features:["Daily NCLEX Questions (10/day)","Basic Progress Tracking","WhatsApp Group Access","Email Support"], hot:false },
@@ -112,6 +160,7 @@ export default function App() {
   const [adminView, setAdminView] = useState("list");
   const [filterCat, setFilterCat] = useState("All");
   const [searchQ, setSearchQ] = useState("");
+  const [sataSelections, setSataSelections] = useState([]);
   const [aiCat, setAiCat] = useState("Pharmacology");
   const [aiDiff, setAiDiff] = useState("Mixed");
   const [aiCount, setAiCount] = useState(10);
@@ -120,6 +169,13 @@ export default function App() {
   const [aiError, setAiError] = useState("");
   const ADMIN_EMAIL = "admin@highimpactnclex.com";
   const heroRef = useRef(null);
+  // Quiz builder state
+  const [qzSettings, setQzSettings] = useState({ cats:[], diffs:[], count:10, mode:"tutor", timed:false, timePerQ:90, pool:"all" });
+  const [marked, setMarked] = useState([]);
+  const [timeLeft, setTimeLeft] = useState(null);
+  const [timerActive, setTimerActive] = useState(false);
+  const [reviewMode, setReviewMode] = useState(false);
+  const timerRef = useRef(null);
 
   // Animated counters
   useEffect(() => {
@@ -143,24 +199,78 @@ export default function App() {
     return () => clearInterval(timer);
   }, [page]);
 
-  const startTest = () => {
-    const shuffled = [...Q].sort(() => Math.random() - 0.5).slice(0, 5);
-    setTs({ active:true, qs:shuffled, cur:0, ans:[], done:false, score:0 });
-    setSel(null); setShowR(false); setPage("test");
+  const openQuizBuilder = () => setPage("quizbuilder");
+
+  const launchQuiz = (settings) => {
+    let pool = [...adminQs];
+    if (settings.pool === "marked") pool = pool.filter(q => marked.includes(q.id));
+    if (settings.cats.length > 0) pool = pool.filter(q => settings.cats.includes(q.cat));
+    if (settings.diffs.length > 0) pool = pool.filter(q => settings.diffs.includes(q.diff));
+    if (pool.length === 0) { alert("No questions match your filters. Try different settings!"); return; }
+    const shuffled = pool.sort(() => Math.random() - 0.5).slice(0, Math.min(settings.count, pool.length));
+    setTs({ active:true, qs:shuffled, cur:0, ans:[], done:false, score:0, mode:settings.mode, timed:settings.timed });
+    setQzSettings(settings);
+    setSel(null); setSataSelections([]); setShowR(false); setMarked([]); setReviewMode(false);
+    if (settings.timed) { setTimeLeft(settings.timePerQ); setTimerActive(true); } else { setTimeLeft(null); setTimerActive(false); }
+    setPage("test");
   };
 
-  const answer = (i) => { if (sel !== null) return; setSel(i); setShowR(true); };
+  const startTest = () => openQuizBuilder();
+
+  // Timer countdown
+  useEffect(() => {
+    if (!timerActive || timeLeft === null) return;
+    if (timeLeft <= 0) { setSel(-1); setShowR(true); setTimerActive(false); return; }
+    timerRef.current = setTimeout(() => setTimeLeft(t => t - 1), 1000);
+    return () => clearTimeout(timerRef.current);
+  }, [timerActive, timeLeft]);
+
+  const resetTimer = () => {
+    if (ts.timed && qzSettings.timed) { setTimeLeft(qzSettings.timePerQ); setTimerActive(true); }
+  };
+
+  const isSATA = ts.qs[ts.cur]?.type === "SATA";
+
+  const answer = (i) => {
+    if (!isSATA) { if (sel !== null) return; setSel(i); setShowR(true); return; }
+    setSataSelections(prev => prev.includes(i) ? prev.filter(x=>x!==i) : [...prev,i]);
+  };
+
+  const submitSATA = () => { setShowR(true); setSel(0); };
+
+  const isSATACorrect = (q, selections) => {
+    const correct = [...q.correct].sort().join(",");
+    const selected = [...selections].sort().join(",");
+    return correct === selected;
+  };
 
   const next = () => {
-    const ans = [...ts.ans, sel];
+    const curQ = ts.qs[ts.cur];
+    const answerVal = curQ.type === "SATA" ? sataSelections : sel;
+    const ans = [...ts.ans, answerVal];
     if (ts.cur + 1 >= ts.qs.length) {
-      const score = ans.filter((a,i) => a === ts.qs[i].correct).length;
-      setTs({ ...ts, ans, done:true, score });
+      const score = ans.filter((a,i) => {
+        const q = ts.qs[i];
+        if (q.type === "SATA") return isSATACorrect(q, a);
+        return a === q.correct;
+      }).length;
+      setTs({ ...ts, ans, done:true, score }); setTimerActive(false);
     } else {
       setTs({ ...ts, ans, cur: ts.cur + 1 });
-      setSel(null); setShowR(false);
+      setSel(null); setSataSelections([]); setShowR(false); resetTimer();
     }
   };
+
+  const toggleMark = () => {
+    const qId = ts.qs[ts.cur]?.id;
+    if (!qId) return;
+    setMarked(prev => prev.includes(qId) ? prev.filter(x=>x!==qId) : [...prev, qId]);
+  };
+
+  const isMarked = marked.includes(ts.qs[ts.cur]?.id);
+  const shouldShowR = ts.mode === "tutor" ? showR : false;
+  const timerPct = qzSettings.timePerQ > 0 ? (timeLeft / qzSettings.timePerQ) * 100 : 100;
+  const timerColor = timerPct > 50 ? "#00C896" : timerPct > 25 ? "#FFB800" : "#FF4757";
 
   const login = () => {
     const isAdmin = form.email === "admin@highimpactnclex.com";
@@ -171,34 +281,182 @@ export default function App() {
   const generateWithAI = async () => {
     setAiLoading(true); setAiError(""); setAiGenerated([]);
     try {
-      const diffText = aiDiff === "Mixed" ? "a mix of Easy, Medium, and Hard" : aiDiff;
-      const prompt = `Generate ${aiCount} NCLEX-RN style multiple choice questions for the category: ${aiCat}. Difficulty: ${diffText}.
+      const diffText = aiDiff === "Mixed" ? "a mix of Hard and Very Hard" : aiDiff;
+      const prompt = `You are the world's most rigorous NCLEX-RN item developer, trained by the National Council of State Boards of Nursing (NCSBN) and certified in the 2023 Next Generation NCLEX (NGN) framework. You write questions used by the top 1% of NCLEX prep programs globally.
 
-Each question must follow this EXACT JSON format — return ONLY a JSON array, no markdown, no explanation:
+YOUR MISSION: Generate ${aiCount} questions for category: ${aiCat} — at difficulty: ${diffText}.
+These questions MUST be harder and more clinically demanding than UWorld, Archer, and Kaplan combined.
+
+══════════════════════════════════════════════════════
+SECTION 1: CRITICAL THINKING LEVELS — MANDATORY
+══════════════════════════════════════════════════════
+Every single question MUST operate at Bloom's Taxonomy Level 4-6 ONLY:
+- Level 4 ANALYSIS: Break down complex clinical data, identify causes, compare findings
+- Level 5 SYNTHESIS: Combine multiple clinical data points to form a clinical judgment
+- Level 6 EVALUATION: Judge the best intervention from competing plausible actions
+
+ABSOLUTELY FORBIDDEN — do NOT write:
+✗ Definition questions ("What is the definition of...")
+✗ Simple recall ("What is the normal range of...")
+✗ Single-step obvious questions ("A client has chest pain. What does the nurse do FIRST?")
+✗ Questions where one answer is obviously correct to any nursing student
+
+REQUIRED — every question MUST:
+✓ Present a COMPLEX multi-system clinical scenario
+✓ Have 2-3 answer options that are ALL defensible at surface level
+✓ Require the nurse to synthesize MULTIPLE clinical data points simultaneously
+✓ Force a clinical decision between competing priorities
+✓ Test the MECHANISM of pathology — not just symptom recognition
+
+══════════════════════════════════════════════════════
+SECTION 2: UPDATED 2023 NCSBN TEST PLAN — APPLY STRICTLY
+══════════════════════════════════════════════════════
+CLIENT NEEDS FRAMEWORK — distribute questions proportionally:
+
+SAFE & EFFECTIVE CARE ENVIRONMENT (26-38%):
+• Management of Care: advance directives, advocacy, case management, client rights, confidentiality/HIPAA, delegation (5 rights), establishing priorities, ethical practice, informed consent, legal responsibilities, mandatory reporting, referrals, supervision of LPN/NAP
+• Safety & Infection Control: standard/transmission-based precautions, PPE selection, safe medication administration, hazardous materials, emergency response, fall prevention, restraints
+
+HEALTH PROMOTION & MAINTENANCE (6-12%):
+• Ante/intra/postpartum care, newborn, developmental stages, health screening, immunizations, lifestyle modification, physical assessment techniques, disease prevention
+
+PSYCHOSOCIAL INTEGRITY (6-12%):
+• Therapeutic communication (what to say AND what NOT to say), crisis intervention, abuse/neglect recognition, chemical dependency, grief/loss, mental health disorders, cultural competence, end-of-life care, coping mechanisms
+
+PHYSIOLOGICAL INTEGRITY (38-62%):
+• Pharmacological Therapies: drug mechanisms, adverse/toxic effects, antidotes, high-alert medications, drug-drug/drug-food interactions, dosage calculations, controlled substances
+• Reduction of Risk: lab interpretation with clinical decision-making, diagnostic tests, vital sign trends, post-op complications, system-specific assessments
+• Physiological Adaptation: medical emergencies, fluid/electrolyte imbalances, hemodynamics, sepsis, shock, respiratory failure, cardiac emergencies
+
+══════════════════════════════════════════════════════
+SECTION 3: NEXT GENERATION NCLEX (NGN) — MANDATORY IN EVERY SET
+══════════════════════════════════════════════════════
+The 2023 NGN tests the Clinical Judgment Measurement Model (CJMM). Each question must explicitly test ONE of these 6 skills (label it in your rationale):
+
+CJMM SKILL 1 — RECOGNIZE CUES: "Which findings are most concerning and require immediate follow-up?" Client presents with multiple assessment findings — student must identify which are abnormal AND clinically significant vs. expected/irrelevant
+
+CJMM SKILL 2 — ANALYZE CUES: "What does this data pattern indicate?" Multiple lab values + vitals + symptoms — student must connect the clinical picture to a specific pathophysiology
+
+CJMM SKILL 3 — PRIORITIZE HYPOTHESES: "Which condition is MOST likely given this data?" Student must rank competing clinical possibilities by probability and urgency
+
+CJMM SKILL 4 — GENERATE SOLUTIONS: "Which interventions are appropriate for this client?" Tests knowledge of evidence-based nursing actions for a specific condition
+
+CJMM SKILL 5 — TAKE ACTION: "What is the nurse's PRIORITY/FIRST/MOST IMPORTANT action?" The most common NGN question type — requires Bloom's Level 5-6 thinking
+
+CJMM SKILL 6 — EVALUATE OUTCOMES: "Which finding indicates the intervention was EFFECTIVE/INEFFECTIVE?" Tests clinical judgment about whether treatment is working
+
+NGN CASE STUDY SCENARIO FORMAT (include at least 40% of questions as case studies):
+Each case study must include ALL of these elements in the scenario:
+- Client demographics (age, gender, relevant history)
+- Admitting diagnosis and day of admission/post-op day
+- Current complete vital signs (BP, HR, RR, Temp, SpO2)
+- Recent laboratory values (with exact numbers, not "elevated" or "low")
+- Current medications with doses
+- Physical assessment findings with specific details
+- Relevant nursing interventions already performed
+
+EXAMPLE NGN CASE STUDY:
+"A 72-year-old woman with a history of heart failure (EF 30%), chronic kidney disease (CKD stage 3, baseline creatinine 1.6), and type 2 diabetes is admitted on day 2 post-CABG x3. Current vitals: BP 88/56 mmHg (baseline 118/74), HR 112 bpm (irregular), RR 26/min, Temp 38.4°C, SpO2 89% on 4L nasal cannula. Morning labs: Na 131, K 4.8, Creatinine 2.9 (up from 1.8 yesterday), BUN 48, WBC 18.2, Lactate 3.8 mmol/L, Troponin 0.8 (stable). Current medications: IV furosemide 80mg BID (last dose 6 hours ago), amiodarone 200mg PO daily, metformin HELD, aspirin 81mg daily, insulin glargine 24 units at bedtime. The client appears confused and diaphoretic, urine output for the last 2 hours is 18 mL total."
+THEN ASK: "The nurse is analyzing the assessment findings. Which clinical condition is the HIGHEST priority concern at this time?"
+
+══════════════════════════════════════════════════════
+SECTION 4: CRITICAL THINKING QUESTION TEMPLATES
+══════════════════════════════════════════════════════
+Use THESE specific question formats — they force critical thinking:
+
+TYPE 1 — COMPETING PRIORITIES (hardest format):
+"The nurse receives the following report on four clients. Which client requires the nurse's IMMEDIATE assessment?"
+All 4 clients must have GENUINELY concerning findings — not 1 obvious emergency and 3 mild issues
+
+TYPE 2 — UNEXPECTED DETERIORATION:
+"A client who was stable 2 hours ago now presents with [specific new findings]. Which interpretation by the nurse is MOST accurate?"
+
+TYPE 3 — MEDICATION DECISION WITH CONTEXT:
+"A client is prescribed [drug] [dose] [route]. The nurse reviews the following assessment findings: [specific vitals + labs]. Which action is MOST appropriate?"
+The scenario must create a medication SAFETY decision — not just "give it" or "hold it" based on obvious contraindication
+
+TYPE 4 — MULTI-SYSTEM COMPLEXITY:
+"A client with [condition A] and [condition B] develops [new symptom]. Which pathophysiological explanation is MOST accurate?"
+
+TYPE 5 — DELEGATION TRAP:
+"A charge nurse assigns the following tasks. Which assignment requires IMMEDIATE correction?"
+Include tasks that SEEM appropriate but have a subtle scope-of-practice violation
+
+TYPE 6 — EVALUATE OUTCOMES:
+"A client with [condition] received [intervention]. Which assessment finding indicates the intervention was INEFFECTIVE?"
+The "ineffective" finding must require understanding the pathophysiology — not just common sense
+
+TYPE 7 — LAB INTERPRETATION WITH ACTION:
+"A nurse is reviewing morning labs for a client on [medication]. Which lab result requires IMMEDIATE notification of the provider?"
+Include multiple abnormal labs — student must identify which is MOST dangerous given the clinical context
+
+══════════════════════════════════════════════════════
+SECTION 5: IN-DEPTH RATIONALE REQUIREMENTS — NON-NEGOTIABLE
+══════════════════════════════════════════════════════
+This is the MOST IMPORTANT section. The rationale is what TEACHES nurses.
+Each rationale MUST contain ALL 7 of these sections, clearly labeled:
+
+① CORRECT ANSWER — WHY IT IS RIGHT (minimum 3 sentences):
+- Exact physiological/pharmacological mechanism explaining the correct answer
+- The specific NCSBN Client Needs category this tests
+- Which CJMM Clinical Judgment skill is being assessed
+- Why this is the PRIORITY action over the other plausible options
+
+② WRONG ANSWER A — WHY IT IS INCORRECT (minimum 2 sentences):
+- Exact clinical reason why this option is wrong
+- The common misconception that makes nurses choose this
+- The specific clinical scenario where this WOULD be the correct answer (contextual learning)
+
+③ WRONG ANSWER B — WHY IT IS INCORRECT (minimum 2 sentences):
+- Same structure as above — never say "same as above" — write it out fully
+- Address the specific NCLEX trap this option represents
+
+④ WRONG ANSWER C — WHY IT IS INCORRECT (minimum 2 sentences):
+- Same structure — fully written out
+
+⑤ PATHOPHYSIOLOGY / PHARMACOLOGY DEEP DIVE (minimum 4 sentences):
+- Complete disease mechanism or drug mechanism of action at the cellular/molecular level
+- How the pathophysiology explains the clinical presentation in the scenario
+- Normal laboratory/vital sign ranges with clinical significance of abnormal values
+- Disease progression: what happens if untreated or mistreated
+
+⑥ CLINICAL PEARLS & NCLEX TRAPS (minimum 2 sentences):
+- The specific memory aid or mnemonic that helps nurses remember this concept
+- The most common WRONG answer students choose and exactly why it is wrong
+- High-yield exam tip — "On the NCLEX, when you see [X], always think [Y]"
+- Related concepts that are commonly tested together on the NCLEX
+
+⑦ EVIDENCE-BASED PRACTICE & GUIDELINES (minimum 1 sentence):
+- Current clinical guideline reference (AHA 2023, NCSBN 2023 Test Plan, Surviving Sepsis Campaign, ACOG, Joint Commission, CDC, WHO, etc.)
+- Current best practice standard that supports the correct answer
+
+ABSOLUTE MINIMUM: 12-15 sentences per rationale. Quality over brevity. Nigerian nurses preparing for US NCLEX need to DEEPLY understand the WHY — not just memorize answers.
+
+══════════════════════════════════════════════════════
+SECTION 6: OUTPUT FORMAT — STRICT JSON
+══════════════════════════════════════════════════════
+Return ONLY a valid JSON array. No markdown. No backticks. No text before or after the array:
 [
   {
-    "text": "A nurse is caring for...",
-    "opts": ["Option A", "Option B", "Option C", "Option D"],
-    "correct": 0,
-    "diff": "Medium",
-    "rationale": "Explanation of why the correct answer is correct..."
+    "text": "[Full NGN case study scenario if applicable]. [Precise critical thinking question stem specifying the CJMM skill being tested]?",
+    "opts": [
+      "Option A — clinically plausible, could seem correct to a surface-level thinker",
+      "Option B — the most tempting wrong answer, reflecting a common misconception",
+      "Option C — correct evidence-based nursing action requiring synthesis of all scenario data",
+      "Option D — partially correct but missing a critical clinical consideration"
+    ],
+    "correct": 2,
+    "diff": "Hard",
+    "rationale": "① CORRECT ANSWER (C): [3+ sentences: exact mechanism, NCSBN category, CJMM skill, why prioritized]. ② WRONG ANSWER (A): [2+ sentences: why wrong, what misconception it tests, when it WOULD be correct]. ③ WRONG ANSWER (B): [2+ sentences: why wrong, the specific NCLEX trap]. ④ WRONG ANSWER (D): [2+ sentences: why wrong, what it gets partially right]. ⑤ PATHOPHYSIOLOGY: [4+ sentences: cellular mechanism, clinical presentation explanation, normal vs abnormal values, disease progression]. ⑥ CLINICAL PEARL: [2+ sentences: memory aid, most common wrong choice explanation, NCLEX tip]. ⑦ EVIDENCE BASE: [1+ sentence: specific guideline reference and current best practice standard]."
   }
-]
-
-Rules:
-- Use realistic clinical NCLEX-RN scenarios
-- All 4 options must be plausible
-- correct is the INDEX (0,1,2,3) of the correct answer
-- Rationale must explain clearly why the correct answer is right
-- Vary difficulty levels if Mixed was requested
-- Return ONLY the JSON array`;
+]`;
 
       const res = await fetch("https://api.anthropic.com/v1/messages", {
         method:"POST",
         headers:{"Content-Type":"application/json"},
         body: JSON.stringify({
           model:"claude-sonnet-4-20250514",
-          max_tokens:4000,
+          max_tokens:16000,
           messages:[{role:"user", content: prompt}]
         })
       });
@@ -207,8 +465,10 @@ Rules:
       const clean = raw.replace(/```json|```/g,"").trim();
       const parsed = JSON.parse(clean);
       const withMeta = parsed.map((q,i) => ({
-        ...q, id: Date.now()+i, cat: aiCat,
-        diff: q.diff || aiDiff === "Mixed" ? (i%3===0?"Easy":i%3===1?"Medium":"Hard") : aiDiff
+        ...q,
+        id: Date.now()+i,
+        cat: q.cat || aiCat,
+        diff: q.diff || (aiDiff === "Mixed" ? (i%3===0?"Easy":i%3===1?"Medium":"Hard") : aiDiff)
       }));
       setAiGenerated(withMeta);
     } catch(e) {
@@ -532,7 +792,7 @@ Rules:
               </div>
             </div>
             <div style={{ display:"flex",gap:12 }}>
-              <button className="btn-main shine" onClick={startTest} style={{ padding:"14px 32px",borderRadius:12,fontSize:15 }}>📝 Take Today's Test</button>
+              <button className="btn-main shine" onClick={openQuizBuilder} style={{ padding:"14px 32px",borderRadius:12,fontSize:15 }}>📝 Create Quiz</button>
               <button className="btn-ghost" onClick={()=>{setUser(null);setPage("home");}} style={{ padding:"14px 24px",borderRadius:12,fontSize:14 }}>Logout</button>
             </div>
           </div>
@@ -582,13 +842,13 @@ Rules:
                 <div style={{ fontSize:32,marginBottom:10 }}>🎯</div>
                 <div style={{ fontFamily:"'Playfair Display', serif",fontWeight:900,fontSize:22,marginBottom:6 }}>Today's Test</div>
                 <div style={{ fontSize:13,opacity:0.85,marginBottom:20 }}>10 fresh NCLEX questions are waiting for you!</div>
-                <button onClick={startTest} style={{ background:"#fff",color:"#00A87A",border:"none",padding:"12px 24px",borderRadius:10,fontWeight:800,cursor:"pointer",fontSize:14 }}>Start Now →</button>
+                <button onClick={openQuizBuilder} style={{ background:"#fff",color:"#00A87A",border:"none",padding:"12px 24px",borderRadius:10,fontWeight:800,cursor:"pointer",fontSize:14 }}>Start Now →</button>
               </div>
               <div className="card" style={{ padding:24 }}>
                 <div style={{ fontSize:28,marginBottom:8 }}>📚</div>
                 <div style={{ fontFamily:"'Playfair Display', serif",fontWeight:800,fontSize:18,marginBottom:4 }}>Question Bank</div>
                 <div style={{ fontSize:13,color:"#8A9AAA",marginBottom:14 }}>500+ questions across all categories</div>
-                <button className="btn-ghost" onClick={startTest} style={{ padding:"10px 20px",borderRadius:10,fontSize:13,width:"100%" }}>Browse Questions</button>
+                <button className="btn-ghost" onClick={openQuizBuilder} style={{ padding:"10px 20px",borderRadius:10,fontSize:13,width:"100%" }}>Custom Quiz →</button>
               </div>
             </div>
           </div>
@@ -623,82 +883,395 @@ Rules:
         </div>
       )}
 
+      {/* ─── QUIZ BUILDER PAGE ─── */}
+      {page==="quizbuilder" && (
+        <div className="fade-in" style={{ padding:"40px 5vw",maxWidth:900,margin:"0 auto" }}>
+          <div style={{ marginBottom:32 }}>
+            <h1 style={{ fontFamily:"'Playfair Display',serif",fontWeight:900,fontSize:36,marginBottom:6 }}>🎯 Create Your Quiz</h1>
+            <p style={{ color:"#8A9AAA",fontSize:15 }}>Customize your practice session — just like UWorld & Archer Review</p>
+          </div>
+
+          {(()=>{
+            const [localSettings, setLocalSettings] = React.useState({ cats:[], diffs:[], count:10, mode:"tutor", timed:false, timePerQ:90, pool:"all" });
+            const allCats = [...new Set(adminQs.map(q=>q.cat))];
+            const toggleCat = c => setLocalSettings(s=>({ ...s, cats: s.cats.includes(c)?s.cats.filter(x=>x!==c):[...s.cats,c] }));
+            const toggleDiff = d => setLocalSettings(s=>({ ...s, diffs: s.diffs.includes(d)?s.diffs.filter(x=>x!==d):[...s.diffs,d] }));
+            const poolCount = (() => {
+              let p = [...adminQs];
+              if (localSettings.pool==="marked") p = p.filter(q=>marked.includes(q.id));
+              if (localSettings.cats.length>0) p = p.filter(q=>localSettings.cats.includes(q.cat));
+              if (localSettings.diffs.length>0) p = p.filter(q=>localSettings.diffs.includes(q.diff));
+              return p.length;
+            })();
+            return (
+              <div style={{ display:"grid",gridTemplateColumns:"1fr 1fr",gap:24 }}>
+                {/* Left column */}
+                <div style={{ display:"flex",flexDirection:"column",gap:20 }}>
+                  {/* Question Pool */}
+                  <div className="card" style={{ padding:28 }}>
+                    <h3 style={{ fontWeight:800,fontSize:16,marginBottom:16,color:"#0D1B2A" }}>📦 Question Pool</h3>
+                    {[["all","All Questions",adminQs.length],["marked","Marked Questions ⚑",marked.length]].map(([v,l,n])=>(
+                      <div key={v} onClick={()=>setLocalSettings(s=>({...s,pool:v}))} style={{ display:"flex",alignItems:"center",justifyContent:"space-between",padding:"12px 16px",borderRadius:10,border:`2px solid ${localSettings.pool===v?"#00C896":"#E8ECF0"}`,background:localSettings.pool===v?"#E8FBF5":"#fff",cursor:"pointer",marginBottom:10,transition:"all 0.2s" }}>
+                        <span style={{ fontWeight:600,fontSize:14,color:localSettings.pool===v?"#00A87A":"#2A3A4A" }}>{l}</span>
+                        <span style={{ fontWeight:800,fontSize:13,color:localSettings.pool===v?"#00A87A":"#8A9AAA",background:localSettings.pool===v?"#C8F5E8":"#F0F3F7",padding:"3px 10px",borderRadius:100 }}>{n}</span>
+                      </div>
+                    ))}
+                  </div>
+
+                  {/* Categories */}
+                  <div className="card" style={{ padding:28 }}>
+                    <h3 style={{ fontWeight:800,fontSize:16,marginBottom:4,color:"#0D1B2A" }}>📚 Categories</h3>
+                    <p style={{ fontSize:12,color:"#8A9AAA",marginBottom:14 }}>Leave empty to include all categories</p>
+                    <div style={{ display:"flex",flexWrap:"wrap",gap:8 }}>
+                      {allCats.map(c=>{
+                        const sel = localSettings.cats.includes(c);
+                        return <button key={c} onClick={()=>toggleCat(c)} style={{ padding:"7px 14px",borderRadius:100,border:`2px solid ${sel?"#00C896":"#E8ECF0"}`,background:sel?"#00C896":"#fff",color:sel?"#fff":"#5A6A7A",fontWeight:700,fontSize:12,cursor:"pointer",transition:"all 0.2s" }}>{c}</button>;
+                      })}
+                    </div>
+                  </div>
+
+                  {/* Difficulty */}
+                  <div className="card" style={{ padding:28 }}>
+                    <h3 style={{ fontWeight:800,fontSize:16,marginBottom:4,color:"#0D1B2A" }}>💪 Difficulty</h3>
+                    <p style={{ fontSize:12,color:"#8A9AAA",marginBottom:14 }}>Leave empty to include all difficulties</p>
+                    <div style={{ display:"flex",gap:10 }}>
+                      {[["Easy","#00C896"],["Medium","#FFB800"],["Hard","#FF4757"]].map(([d,c])=>{
+                        const sel = localSettings.diffs.includes(d);
+                        return <button key={d} onClick={()=>toggleDiff(d)} style={{ flex:1,padding:"10px",borderRadius:10,border:`2px solid ${sel?c:"#E8ECF0"}`,background:sel?c:"#fff",color:sel?"#fff":"#5A6A7A",fontWeight:800,fontSize:13,cursor:"pointer",transition:"all 0.2s" }}>{d}</button>;
+                      })}
+                    </div>
+                  </div>
+                </div>
+
+                {/* Right column */}
+                <div style={{ display:"flex",flexDirection:"column",gap:20 }}>
+                  {/* Test Mode */}
+                  <div className="card" style={{ padding:28 }}>
+                    <h3 style={{ fontWeight:800,fontSize:16,marginBottom:16,color:"#0D1B2A" }}>📖 Test Mode</h3>
+                    {[
+                      ["tutor","📖 Tutor Mode","See rationale & answer after EACH question"],
+                      ["test","📝 Test Mode","See all answers ONLY at the end (like real NCLEX)"]
+                    ].map(([v,l,desc])=>(
+                      <div key={v} onClick={()=>setLocalSettings(s=>({...s,mode:v}))} style={{ padding:"14px 18px",borderRadius:12,border:`2px solid ${localSettings.mode===v?"#00C896":"#E8ECF0"}`,background:localSettings.mode===v?"#E8FBF5":"#fff",cursor:"pointer",marginBottom:12,transition:"all 0.2s" }}>
+                        <div style={{ fontWeight:800,fontSize:14,color:localSettings.mode===v?"#00A87A":"#0D1B2A",marginBottom:4 }}>{l}</div>
+                        <div style={{ fontSize:12,color:"#8A9AAA" }}>{desc}</div>
+                      </div>
+                    ))}
+                  </div>
+
+                  {/* Timer */}
+                  <div className="card" style={{ padding:28 }}>
+                    <div style={{ display:"flex",justifyContent:"space-between",alignItems:"center",marginBottom:16 }}>
+                      <h3 style={{ fontWeight:800,fontSize:16,color:"#0D1B2A" }}>⏱️ Timer</h3>
+                      <div onClick={()=>setLocalSettings(s=>({...s,timed:!s.timed}))} style={{ width:48,height:26,borderRadius:13,background:localSettings.timed?"#00C896":"#D0D7E0",cursor:"pointer",position:"relative",transition:"all 0.3s" }}>
+                        <div style={{ width:20,height:20,borderRadius:"50%",background:"#fff",position:"absolute",top:3,left:localSettings.timed?24:3,transition:"all 0.3s",boxShadow:"0 2px 4px rgba(0,0,0,0.2)" }} />
+                      </div>
+                    </div>
+                    {localSettings.timed ? (
+                      <div>
+                        <p style={{ fontSize:13,color:"#8A9AAA",marginBottom:12 }}>Seconds per question:</p>
+                        <div style={{ display:"flex",gap:8,flexWrap:"wrap" }}>
+                          {[30,60,90,120].map(t=>(
+                            <button key={t} onClick={()=>setLocalSettings(s=>({...s,timePerQ:t}))} style={{ flex:1,padding:"10px 8px",borderRadius:10,border:`2px solid ${localSettings.timePerQ===t?"#FFB800":"#E8ECF0"}`,background:localSettings.timePerQ===t?"#FFF8E6":"#fff",color:localSettings.timePerQ===t?"#FF8C00":"#5A6A7A",fontWeight:800,fontSize:13,cursor:"pointer" }}>{t}s</button>
+                          ))}
+                        </div>
+                        <p style={{ fontSize:11,color:"#FF4757",marginTop:10,fontWeight:600 }}>⚠️ Unanswered questions are marked wrong when time runs out</p>
+                      </div>
+                    ) : <p style={{ fontSize:13,color:"#8A9AAA" }}>Practice at your own pace — no time pressure</p>}
+                  </div>
+
+                  {/* Question Count */}
+                  <div className="card" style={{ padding:28 }}>
+                    <h3 style={{ fontWeight:800,fontSize:16,marginBottom:12,color:"#0D1B2A" }}>🔢 Number of Questions</h3>
+                    <div style={{ display:"flex",gap:8,flexWrap:"wrap" }}>
+                      {[5,10,15,20,30,40].map(n=>(
+                        <button key={n} onClick={()=>setLocalSettings(s=>({...s,count:n}))} style={{ flex:1,minWidth:50,padding:"10px 8px",borderRadius:10,border:`2px solid ${localSettings.count===n?"#6C63FF":"#E8ECF0"}`,background:localSettings.count===n?"#F0EEFF":"#fff",color:localSettings.count===n?"#6C63FF":"#5A6A7A",fontWeight:800,fontSize:14,cursor:"pointer" }}>{n}</button>
+                      ))}
+                    </div>
+                    <p style={{ fontSize:12,color:"#8A9AAA",marginTop:10 }}>{poolCount} questions available with current filters</p>
+                  </div>
+
+                  {/* Launch */}
+                  <button className="btn-main shine" onClick={()=>launchQuiz(localSettings)} style={{ padding:"18px",borderRadius:14,fontSize:17,fontWeight:900 }}>
+                    🚀 Start {Math.min(localSettings.count, poolCount)} Question Quiz
+                  </button>
+                  <button className="btn-ghost" onClick={()=>setPage("dashboard")} style={{ padding:"14px",borderRadius:12,fontSize:14 }}>← Back to Dashboard</button>
+                </div>
+              </div>
+            );
+          })()}
+        </div>
+      )}
+
       {/* ─── TEST PAGE ─── */}
       {page==="test" && ts.active && (
-        <div className="fade-in" style={{ padding:"40px 24px",maxWidth:740,margin:"0 auto" }}>
+        <div className="fade-in" style={{ background:"#F5F7FA",minHeight:"calc(100vh - 68px)" }}>
           {!ts.done ? (
             <>
-              {/* Progress */}
-              <div style={{ display:"flex",justifyContent:"space-between",alignItems:"center",marginBottom:28,flexWrap:"wrap",gap:12 }}>
-                <div>
-                  <span className="badge" style={{ marginBottom:8,display:"inline-block" }}>{ts.qs[ts.cur]?.cat}</span>
-                  <p style={{ color:"#8A9AAA",fontSize:14,fontWeight:600 }}>Question {ts.cur+1} of {ts.qs.length}</p>
+              {/* UWorld-style Top Bar */}
+              <div style={{ background:"#0D1B2A",padding:"12px 24px",display:"flex",alignItems:"center",justifyContent:"space-between",gap:12,flexWrap:"wrap" }}>
+                <div style={{ display:"flex",alignItems:"center",gap:12 }}>
+                  <span style={{ color:"rgba(255,255,255,0.5)",fontSize:13,fontWeight:600 }}>Question {ts.cur+1} of {ts.qs.length}</span>
+                  <span className="badge" style={{ fontSize:11 }}>{ts.qs[ts.cur]?.cat}</span>
+                  <span style={{ fontSize:11,fontWeight:700,padding:"3px 10px",borderRadius:100,background:ts.qs[ts.cur]?.diff==="Easy"?"#00C896":ts.qs[ts.cur]?.diff==="Medium"?"#FFB800":"#FF4757",color:"#fff" }}>{ts.qs[ts.cur]?.diff}</span>
+                  {ts.mode==="tutor" && <span style={{ fontSize:11,background:"rgba(108,99,255,0.3)",color:"#A89CFF",padding:"3px 10px",borderRadius:100,fontWeight:700 }}>📖 TUTOR</span>}
+                  {ts.timed && <span style={{ fontSize:11,background:"rgba(255,184,0,0.2)",color:"#FFB800",padding:"3px 10px",borderRadius:100,fontWeight:700 }}>⏱️ TIMED</span>}
                 </div>
-                <div style={{ display:"flex",gap:6 }}>
-                  {ts.qs.map((_,i)=>(
-                    <div key={i} style={{ height:6,width:i===ts.cur?32:20,borderRadius:3,background:i<ts.cur?"#00C896":i===ts.cur?"#FFB800":"#E8ECF0",transition:"all 0.3s" }} />
-                  ))}
+                <div style={{ display:"flex",alignItems:"center",gap:10 }}>
+                  {/* Timer display */}
+                  {ts.timed && timeLeft !== null && (
+                    <div style={{ display:"flex",alignItems:"center",gap:8 }}>
+                      <div style={{ width:120,height:6,background:"rgba(255,255,255,0.1)",borderRadius:3,overflow:"hidden" }}>
+                        <div style={{ height:"100%",width:`${timerPct}%`,background:timerColor,transition:"width 1s linear",borderRadius:3 }} />
+                      </div>
+                      <span style={{ color:timerColor,fontWeight:900,fontSize:16,minWidth:36,textAlign:"right" }}>{timeLeft}s</span>
+                    </div>
+                  )}
+                  {/* Mark for review */}
+                  <button onClick={toggleMark} style={{ background:isMarked?"#FFB800":"rgba(255,255,255,0.1)",border:"none",color:isMarked?"#0D1B2A":"rgba(255,255,255,0.6)",padding:"6px 14px",borderRadius:8,cursor:"pointer",fontWeight:700,fontSize:12,transition:"all 0.2s" }}>
+                    {isMarked?"⚑ Marked":"⚐ Mark"}
+                  </button>
+                  <button onClick={()=>{setTimerActive(false);setPage("dashboard");}} style={{ background:"rgba(255,255,255,0.1)",border:"none",color:"rgba(255,255,255,0.5)",padding:"6px 14px",borderRadius:8,cursor:"pointer",fontSize:12 }}>✕ End</button>
                 </div>
               </div>
 
+              {/* Progress bar */}
+              <div style={{ height:4,background:"#E8ECF0" }}>
+                <div style={{ height:"100%",width:`${((ts.cur+1)/ts.qs.length)*100}%`,background:"linear-gradient(90deg,#00C896,#00A87A)",transition:"width 0.4s ease" }} />
+              </div>
+
+              {/* Question dots */}
+              <div style={{ padding:"10px 24px",background:"#fff",borderBottom:"1px solid #E8ECF0",display:"flex",gap:5,flexWrap:"wrap" }}>
+                {ts.qs.map((_,i)=>{
+                  const answered = i < ts.cur;
+                  const current = i === ts.cur;
+                  const markedQ = marked.includes(ts.qs[i]?.id);
+                  return <div key={i} style={{ width:22,height:22,borderRadius:4,fontSize:10,fontWeight:800,display:"flex",alignItems:"center",justifyContent:"center",background:current?"#0D1B2A":answered?"#00C896":markedQ?"#FFB800":"#F0F3F7",color:current||answered||markedQ?"#fff":"#8A9AAA",cursor:"pointer",transition:"all 0.2s" }}>{markedQ&&!answered?"⚑":i+1}</div>;
+                })}
+              </div>
+
+              {/* Main content area */}
+              <div style={{ padding:"32px 24px",maxWidth:860,margin:"0 auto" }}>
+
               {/* Question */}
               <div className="card" style={{ padding:36,marginBottom:20,borderLeft:"5px solid #00C896" }}>
-                <div style={{ fontSize:12,fontWeight:800,color:"#00C896",letterSpacing:"0.12em",marginBottom:14,textTransform:"uppercase" }}>{ts.qs[ts.cur]?.diff} · {ts.qs[ts.cur]?.cat}</div>
-                <p style={{ fontSize:17,lineHeight:1.8,color:"#0D1B2A",fontWeight:500 }}>{ts.qs[ts.cur]?.text}</p>
+                {ts.qs[ts.cur]?.type==="SATA" && <div style={{ display:"inline-block",background:"linear-gradient(135deg,#0D1B2A,#1A2F47)",color:"#FFB800",padding:"6px 14px",borderRadius:8,fontSize:11,fontWeight:800,marginBottom:14,letterSpacing:"0.05em" }}>⚠️ SELECT ALL THAT APPLY (SATA)</div>}
+                <p style={{ fontSize:17,lineHeight:1.85,color:"#0D1B2A",fontWeight:500 }}>{ts.qs[ts.cur]?.text}</p>
               </div>
 
               {/* Options */}
               <div style={{ display:"flex",flexDirection:"column",gap:12,marginBottom:20 }}>
                 {ts.qs[ts.cur]?.opts.map((opt,idx)=>{
-                  const isC = idx===ts.qs[ts.cur].correct;
-                  const isS = idx===sel;
-                  let cls = "opt-btn";
-                  if(sel!==null){ if(isC) cls+=" opt-correct"; else if(isS) cls+=" opt-wrong"; }
-                  return (
-                    <button key={idx} className={cls} onClick={()=>answer(idx)} disabled={sel!==null}>
-                      <div style={{ width:32,height:32,borderRadius:"50%",background:sel!==null?(isC?"#00C896":isS?"#FF4757":"#E8ECF0"):"#E8ECF0",display:"flex",alignItems:"center",justifyContent:"center",fontWeight:800,fontSize:13,color:sel!==null&&(isC||isS)?"#fff":"#6A7A8A",flexShrink:0,transition:"all 0.2s" }}>
-                        {String.fromCharCode(65+idx)}
-                      </div>
-                      <span style={{ fontSize:15,color:sel!==null?(isC?"#00A87A":isS?"#FF4757":"#5A6A7A"):"#2A3A4A" }}>{opt}</span>
-                      {sel!==null && isC && <span style={{ marginLeft:"auto",fontSize:20 }}>✅</span>}
-                      {sel!==null && isS && !isC && <span style={{ marginLeft:"auto",fontSize:20 }}>❌</span>}
-                    </button>
-                  );
+                  if (!isSATA) {
+                    const isC = idx===ts.qs[ts.cur].correct;
+                    const isS = idx===sel;
+                    let cls = "opt-btn";
+                    if(sel!==null){ if(isC) cls+=" opt-correct"; else if(isS) cls+=" opt-wrong"; }
+                    return (
+                      <button key={idx} className={cls} onClick={()=>answer(idx)} disabled={sel!==null}>
+                        <div style={{ width:32,height:32,borderRadius:"50%",background:sel!==null?(isC?"#00C896":isS?"#FF4757":"#E8ECF0"):"#E8ECF0",display:"flex",alignItems:"center",justifyContent:"center",fontWeight:800,fontSize:13,color:sel!==null&&(isC||isS)?"#fff":"#6A7A8A",flexShrink:0,transition:"all 0.2s" }}>
+                          {String.fromCharCode(65+idx)}
+                        </div>
+                        <span style={{ fontSize:15,color:sel!==null?(isC?"#00A87A":isS?"#FF4757":"#5A6A7A"):"#2A3A4A" }}>{opt}</span>
+                        {sel!==null && isC && <span style={{ marginLeft:"auto",fontSize:20 }}>✅</span>}
+                        {sel!==null && isS && !isC && <span style={{ marginLeft:"auto",fontSize:20 }}>❌</span>}
+                      </button>
+                    );
+                  } else {
+                    const isSelected = sataSelections.includes(idx);
+                    const isCorrect = ts.qs[ts.cur].correct.includes(idx);
+                    let bg = isSelected ? "#0D1B2A" : "#fff";
+                    let border = isSelected ? "#00C896" : "#E8ECF0";
+                    let color = isSelected ? "#fff" : "#2A3A4A";
+                    if (showR) {
+                      if (isCorrect && isSelected) { bg="#E8FBF5"; border="#00C896"; color="#00A87A"; }
+                      else if (isCorrect && !isSelected) { bg="#FFF8E6"; border="#FFB800"; color="#FF8C00"; }
+                      else if (!isCorrect && isSelected) { bg="#FFF0F1"; border="#FF4757"; color="#FF4757"; }
+                    }
+                    return (
+                      <button key={idx} onClick={()=>!showR && answer(idx)} disabled={showR} style={{ display:"flex",alignItems:"center",gap:14,padding:"16px 20px",borderRadius:14,border:`2px solid ${border}`,background:bg,cursor:showR?"default":"pointer",transition:"all 0.2s",textAlign:"left" }}>
+                        <div style={{ width:24,height:24,borderRadius:6,border:`2px solid ${isSelected?"#00C896":"#C0C8D0"}`,background:isSelected?"#00C896":"transparent",display:"flex",alignItems:"center",justifyContent:"center",flexShrink:0,transition:"all 0.2s" }}>
+                          {isSelected && <span style={{ color:"#fff",fontSize:14,fontWeight:900 }}>✓</span>}
+                        </div>
+                        <span style={{ fontSize:15,color,fontWeight:500 }}>{opt}</span>
+                        {showR && isCorrect && isSelected && <span style={{ marginLeft:"auto",fontSize:18 }}>✅</span>}
+                        {showR && isCorrect && !isSelected && <span style={{ marginLeft:"auto",fontSize:18 }}>⚠️</span>}
+                        {showR && !isCorrect && isSelected && <span style={{ marginLeft:"auto",fontSize:18 }}>❌</span>}
+                      </button>
+                    );
+                  }
                 })}
               </div>
 
+              {/* SATA Submit Button */}
+              {isSATA && !showR && sataSelections.length > 0 && (
+                <button className="btn-main shine" onClick={submitSATA} style={{ width:"100%",padding:16,borderRadius:14,fontSize:15,marginBottom:16 }}>
+                  Submit My Answers ({sataSelections.length} selected)
+                </button>
+              )}
+
               {/* Rationale */}
-              {showR && (
-                <div className="fade-in card" style={{ padding:24,marginBottom:20,borderLeft:`5px solid ${sel===ts.qs[ts.cur].correct?"#00C896":"#FF4757"}`,background:sel===ts.qs[ts.cur].correct?"#E8FBF5":"#FFF0F1" }}>
-                  <p style={{ fontWeight:800,fontSize:15,marginBottom:8,color:sel===ts.qs[ts.cur].correct?"#00A87A":"#FF4757" }}>
-                    {sel===ts.qs[ts.cur].correct?"✅ Correct! Well done!":"❌ Not quite — here's why:"}
+              {/* Tutor Mode Rationale */}
+              {ts.mode==="tutor" && showR && (
+                <div className="fade-in card" style={{ padding:28,marginBottom:20,borderLeft:`5px solid ${!isSATA?(sel===ts.qs[ts.cur]?.correct?"#00C896":"#FF4757"):(isSATACorrect(ts.qs[ts.cur],sataSelections)?"#00C896":"#FF4757")}`,background:!isSATA?(sel===ts.qs[ts.cur]?.correct?"#E8FBF5":"#FFF0F1"):(isSATACorrect(ts.qs[ts.cur],sataSelections)?"#E8FBF5":"#FFF0F1") }}>
+                  <p style={{ fontWeight:900,fontSize:15,marginBottom:10,color:!isSATA?(sel===ts.qs[ts.cur]?.correct?"#00A87A":"#FF4757"):(isSATACorrect(ts.qs[ts.cur],sataSelections)?"#00A87A":"#FF4757") }}>
+                    {timeLeft===0?"⏱️ Time's up! Here's the explanation:":((!isSATA?(sel===ts.qs[ts.cur]?.correct):(isSATACorrect(ts.qs[ts.cur],sataSelections)))?"✅ Correct! Excellent clinical judgment!":"❌ Not quite — study this rationale carefully:")}
                   </p>
-                  <p style={{ color:"#5A6A7A",fontSize:14,lineHeight:1.75 }}>{ts.qs[ts.cur].rationale}</p>
+                  {isSATA && <div style={{ background:"rgba(0,168,122,0.1)",padding:"10px 14px",borderRadius:8,marginBottom:12 }}><p style={{ fontSize:13,color:"#00A87A",fontWeight:800 }}>✓ Correct answers: {ts.qs[ts.cur]?.correct?.map?.(i=>ts.qs[ts.cur].opts[i]).join(" | ")}</p></div>}
+                  <div style={{ background:"rgba(0,0,0,0.03)",borderRadius:10,padding:"16px 18px" }}>
+                    <p style={{ fontSize:13,fontWeight:800,color:"#5A6A7A",marginBottom:8,letterSpacing:"0.08em" }}>📝 RATIONALE</p>
+                    <p style={{ color:"#2A3A4A",fontSize:14,lineHeight:2 }}>{ts.qs[ts.cur]?.rationale}</p>
+                  </div>
+                </div>
+              )}
+
+              {/* Test Mode hint */}
+              {ts.mode==="test" && showR && (
+                <div className="fade-in" style={{ padding:"14px 18px",borderRadius:12,background:"#FFF8E6",border:"1px solid #FFB800",marginBottom:16 }}>
+                  <p style={{ fontSize:13,color:"#FF8C00",fontWeight:700 }}>📝 Test Mode — Rationales will be revealed in the results review</p>
                 </div>
               )}
 
               {sel!==null && (
-                <button className="btn-main" onClick={next} style={{ width:"100%",padding:18,borderRadius:14,fontSize:16 }}>
+                <button className="btn-main shine" onClick={next} style={{ width:"100%",padding:18,borderRadius:14,fontSize:16,fontWeight:800 }}>
                   {ts.cur+1<ts.qs.length?"Next Question →":"See My Results →"}
                 </button>
               )}
+              </div>{/* end maxWidth div */}
             </>
           ) : (
-            // Results
-            <div className="fade-in" style={{ textAlign:"center" }}>
-              <div style={{ width:120,height:120,borderRadius:"50%",background:pct>=80?"linear-gradient(135deg,#00C896,#00A87A)":pct>=60?"linear-gradient(135deg,#FFB800,#FF8C00)":"linear-gradient(135deg,#FF4757,#FF2D3B)",display:"flex",alignItems:"center",justifyContent:"center",margin:"0 auto 28px",fontSize:48 }}>
-                {pct>=80?"🏆":pct>=60?"👍":"📚"}
-              </div>
-              <h2 style={{ fontFamily:"'Playfair Display', serif",fontWeight:900,fontSize:40,marginBottom:8 }}>Test Complete!</h2>
-              <div className="stat-num" style={{ fontSize:88,color:pct>=80?"#00C896":pct>=60?"#FFB800":"#FF4757",lineHeight:1,marginBottom:8 }}>{pct}%</div>
-              <p style={{ color:"#6A7A8A",fontSize:17,marginBottom:12 }}>{ts.score} out of {ts.qs.length} correct</p>
-              <p style={{ fontSize:16,fontWeight:700,color:pct>=80?"#00A87A":pct>=60?"#FF8C00":"#FF4757",marginBottom:48 }}>
-                {pct===100?"🌟 Perfect Score! You're NCLEX ready!":pct>=80?"Excellent work! Keep this momentum!":pct>=60?"Good effort! Review the rationales carefully.":"Keep pushing — review each rationale and try again!"}
-              </p>
-              <div style={{ display:"flex",gap:16,justifyContent:"center",flexWrap:"wrap" }}>
-                <button className="btn-main" onClick={startTest} style={{ padding:"16px 36px",borderRadius:12,fontSize:15 }}>Try Again 🔄</button>
-                <button className="btn-ghost" onClick={()=>setPage("dashboard")} style={{ padding:"16px 36px",borderRadius:12,fontSize:15 }}>Back to Dashboard</button>
-              </div>
+            // ── RESULTS PAGE (UWorld Style) ──
+            <div className="fade-in" style={{ padding:"40px 24px",maxWidth:900,margin:"0 auto" }}>
+              {!reviewMode ? (
+                <>
+                  {/* Score summary */}
+                  <div style={{ display:"grid",gridTemplateColumns:"auto 1fr",gap:32,alignItems:"center",marginBottom:32,flexWrap:"wrap" }}>
+                    <div style={{ width:140,height:140,borderRadius:"50%",background:pct>=80?"linear-gradient(135deg,#00C896,#00A87A)":pct>=60?"linear-gradient(135deg,#FFB800,#FF8C00)":"linear-gradient(135deg,#FF4757,#FF2D3B)",display:"flex",flexDirection:"column",alignItems:"center",justifyContent:"center" }}>
+                      <div style={{ fontSize:42,fontWeight:900,color:"#fff",lineHeight:1 }}>{pct}%</div>
+                      <div style={{ fontSize:12,color:"rgba(255,255,255,0.8)",fontWeight:600 }}>{ts.score}/{ts.qs.length}</div>
+                    </div>
+                    <div>
+                      <h2 style={{ fontFamily:"'Playfair Display',serif",fontWeight:900,fontSize:34,marginBottom:8 }}>
+                        {pct===100?"🌟 Perfect Score!":pct>=80?"🏆 Excellent Work!":pct>=60?"👍 Good Effort!":"📚 Keep Studying!"}
+                      </h2>
+                      <p style={{ color:"#6A7A8A",fontSize:15,marginBottom:4 }}>{ts.score} correct out of {ts.qs.length} questions</p>
+                      <p style={{ fontSize:14,color:pct>=80?"#00A87A":pct>=60?"#FF8C00":"#FF4757",fontWeight:700 }}>
+                        {pct===100?"You are NCLEX ready! 🎉":pct>=80?"Outstanding! Review any missed questions.":pct>=60?"Review rationales carefully — you are improving!":"Focus on your weak categories and try again."}
+                      </p>
+                    </div>
+                  </div>
+
+                  {/* Stats row */}
+                  <div style={{ display:"grid",gridTemplateColumns:"repeat(4,1fr)",gap:16,marginBottom:28 }}>
+                    {[
+                      {label:"Correct",val:ts.score,color:"#00C896",bg:"#E8FBF5",icon:"✅"},
+                      {label:"Incorrect",val:ts.qs.length-ts.score,color:"#FF4757",bg:"#FFF0F1",icon:"❌"},
+                      {label:"Marked",val:ts.qs.filter(q=>marked.includes(q.id)).length,color:"#FFB800",bg:"#FFF8E6",icon:"⚑"},
+                      {label:"Score",val:`${pct}%`,color:pct>=80?"#00C896":pct>=60?"#FFB800":"#FF4757",bg:"#F0EEFF",icon:"📊"},
+                    ].map(s=>(
+                      <div key={s.label} className="card" style={{ padding:20,textAlign:"center",borderTop:`3px solid ${s.color}`,background:s.bg }}>
+                        <div style={{ fontSize:24,marginBottom:6 }}>{s.icon}</div>
+                        <div style={{ fontFamily:"'Playfair Display',serif",fontSize:28,fontWeight:900,color:s.color }}>{s.val}</div>
+                        <div style={{ fontSize:12,color:"#8A9AAA",fontWeight:600 }}>{s.label}</div>
+                      </div>
+                    ))}
+                  </div>
+
+                  {/* Performance by Category */}
+                  <div className="card" style={{ padding:28,marginBottom:24 }}>
+                    <h3 style={{ fontFamily:"'Playfair Display',serif",fontWeight:800,fontSize:20,marginBottom:20 }}>📊 Performance by Category</h3>
+                    {(()=>{
+                      const cats = [...new Set(ts.qs.map(q=>q.cat))];
+                      return cats.map(cat => {
+                        const catQs = ts.qs.filter(q=>q.cat===cat);
+                        const catCorrect = catQs.filter((q,i)=>{
+                          const qIdx = ts.qs.indexOf(q);
+                          const a = ts.ans[qIdx];
+                          return q.type==="SATA" ? isSATACorrect(q,a||[]) : a===q.correct;
+                        }).length;
+                        const catPct = Math.round((catCorrect/catQs.length)*100);
+                        const c = catPct>=80?"#00C896":catPct>=60?"#FFB800":"#FF4757";
+                        return (
+                          <div key={cat} style={{ marginBottom:16 }}>
+                            <div style={{ display:"flex",justifyContent:"space-between",marginBottom:8 }}>
+                              <span style={{ fontWeight:700,fontSize:14,color:"#0D1B2A" }}>{cat}</span>
+                              <span style={{ fontWeight:800,fontSize:14,color:c }}>{catCorrect}/{catQs.length} ({catPct}%)</span>
+                            </div>
+                            <div style={{ height:10,background:"#F0F3F7",borderRadius:5,overflow:"hidden" }}>
+                              <div style={{ height:"100%",width:`${catPct}%`,background:`linear-gradient(90deg,${c},${c}99)`,borderRadius:5,transition:"width 0.8s ease" }} />
+                            </div>
+                            {catPct < 60 && <p style={{ fontSize:11,color:"#FF4757",marginTop:4,fontWeight:600 }}>⚠️ Needs improvement — review this category</p>}
+                          </div>
+                        );
+                      });
+                    })()}
+                  </div>
+
+                  {/* Action buttons */}
+                  <div style={{ display:"flex",gap:14,flexWrap:"wrap" }}>
+                    <button className="btn-main shine" onClick={()=>setReviewMode(true)} style={{ padding:"16px 32px",borderRadius:12,fontSize:15,flex:1 }}>📋 Review All Questions & Rationales</button>
+                    <button className="btn-ghost" onClick={openQuizBuilder} style={{ padding:"16px 24px",borderRadius:12,fontSize:14 }}>🔄 New Quiz</button>
+                    <button className="btn-ghost" onClick={()=>setPage("dashboard")} style={{ padding:"16px 24px",borderRadius:12,fontSize:14 }}>🏠 Dashboard</button>
+                  </div>
+                </>
+              ) : (
+                // ── REVIEW MODE (Test mode shows all rationales here) ──
+                <>
+                  <div style={{ display:"flex",justifyContent:"space-between",alignItems:"center",marginBottom:28,flexWrap:"wrap",gap:12 }}>
+                    <div>
+                      <h2 style={{ fontFamily:"'Playfair Display',serif",fontWeight:900,fontSize:28 }}>📋 Question Review</h2>
+                      <p style={{ color:"#8A9AAA",fontSize:14 }}>{ts.qs.length} questions · {ts.score} correct · {pct}%</p>
+                    </div>
+                    <button className="btn-ghost" onClick={()=>setReviewMode(false)} style={{ padding:"10px 20px",borderRadius:10,fontSize:13 }}>← Back to Results</button>
+                  </div>
+                  <div style={{ display:"flex",flexDirection:"column",gap:20 }}>
+                    {ts.qs.map((q,qIdx)=>{
+                      const a = ts.ans[qIdx];
+                      const correct = q.type==="SATA" ? isSATACorrect(q,a||[]) : a===q.correct;
+                      const isMarkedQ = marked.includes(q.id);
+                      return (
+                        <div key={q.id} className="card" style={{ padding:28,borderLeft:`5px solid ${correct?"#00C896":"#FF4757"}` }}>
+                          <div style={{ display:"flex",gap:10,marginBottom:12,flexWrap:"wrap",alignItems:"center" }}>
+                            <span style={{ fontWeight:800,fontSize:13,color:correct?"#00A87A":"#FF4757" }}>{correct?"✅ Correct":"❌ Incorrect"}</span>
+                            <span className="tag" style={{ fontSize:11 }}>{q.cat}</span>
+                            <span style={{ fontSize:11,fontWeight:700,padding:"3px 10px",borderRadius:100,background:q.diff==="Easy"?"#E8FBF5":q.diff==="Medium"?"#FFF8E6":"#FFF0F1",color:q.diff==="Easy"?"#00A87A":q.diff==="Medium"?"#FF8C00":"#FF4757" }}>{q.diff}</span>
+                            {isMarkedQ && <span style={{ fontSize:11,fontWeight:700,color:"#FFB800" }}>⚑ Marked</span>}
+                            <span style={{ fontSize:12,color:"#8A9AAA",marginLeft:"auto" }}>Q{qIdx+1}</span>
+                          </div>
+                          <p style={{ fontSize:14,color:"#0D1B2A",lineHeight:1.8,fontWeight:500,marginBottom:16 }}>{q.text}</p>
+                          {/* Show all options with correct/incorrect highlights */}
+                          <div style={{ display:"flex",flexDirection:"column",gap:8,marginBottom:16 }}>
+                            {q.opts.map((opt,oi)=>{
+                              const isCorrectOpt = q.type==="SATA" ? q.correct.includes(oi) : oi===q.correct;
+                              const wasSelected = q.type==="SATA" ? (a||[]).includes(oi) : a===oi;
+                              let bg="#fff",border="#E8ECF0",color="#5A6A7A";
+                              if(isCorrectOpt){bg="#E8FBF5";border="#00C896";color="#00A87A";}
+                              if(wasSelected&&!isCorrectOpt){bg="#FFF0F1";border="#FF4757";color="#FF4757";}
+                              return (
+                                <div key={oi} style={{ padding:"10px 14px",borderRadius:10,border:`2px solid ${border}`,background:bg,display:"flex",alignItems:"center",gap:10 }}>
+                                  <span style={{ fontWeight:800,fontSize:12,color }}>{String.fromCharCode(65+oi)}.</span>
+                                  <span style={{ fontSize:13,color,fontWeight:isCorrectOpt?700:400 }}>{opt}</span>
+                                  {isCorrectOpt && <span style={{ marginLeft:"auto",fontSize:14 }}>✅</span>}
+                                  {wasSelected && !isCorrectOpt && <span style={{ marginLeft:"auto",fontSize:14 }}>❌ Your answer</span>}
+                                </div>
+                              );
+                            })}
+                          </div>
+                          {/* Rationale */}
+                          <div style={{ background:"#F5F7FA",borderRadius:10,padding:"16px 18px" }}>
+                            <p style={{ fontSize:12,fontWeight:800,color:"#8A9AAA",marginBottom:8,letterSpacing:"0.08em" }}>📝 RATIONALE</p>
+                            <p style={{ fontSize:13,color:"#2A3A4A",lineHeight:2 }}>{q.rationale}</p>
+                          </div>
+                        </div>
+                      );
+                    })}
+                  </div>
+                  <div style={{ display:"flex",gap:14,marginTop:28,flexWrap:"wrap" }}>
+                    <button className="btn-main" onClick={openQuizBuilder} style={{ padding:"16px 32px",borderRadius:12,fontSize:15 }}>🔄 New Quiz</button>
+                    <button className="btn-ghost" onClick={()=>setPage("dashboard")} style={{ padding:"16px 24px",borderRadius:12,fontSize:14 }}>🏠 Dashboard</button>
+                  </div>
+                </>
+              )}
             </div>
           )}
         </div>
@@ -848,9 +1421,17 @@ Rules:
                 <div style={{ display:"flex",alignItems:"center",gap:12,marginBottom:8 }}>
                   <span style={{ fontSize:32 }}>🤖</span>
                   <div>
-                    <h3 style={{ fontFamily:"'Playfair Display',serif",fontSize:24,fontWeight:900 }}>AI Question Generator</h3>
-                    <p style={{ color:"rgba(255,255,255,0.6)",fontSize:14,marginTop:2 }}>Generate real NCLEX-style questions instantly using AI</p>
+                    <h3 style={{ fontFamily:"'Playfair Display',serif",fontSize:24,fontWeight:900 }}>NGN AI Question Generator</h3>
+                    <p style={{ color:"rgba(255,255,255,0.6)",fontSize:14,marginTop:2 }}>Generates Next Generation NCLEX (NGN) questions based on the updated 2023 NCSBN Test Plan</p>
                   </div>
+                </div>
+                <div style={{ display:"flex",gap:8,flexWrap:"wrap",marginBottom:4 }}>
+                  {["✅ 2023 NCSBN Test Plan","✅ NGN Case Studies","✅ CJMM 6 Skills","✅ Bloom's Level 4-6 Only","✅ 7-Section Deep Rationales","✅ UWorld-Level Difficulty"].map(tag=>(
+                    <span key={tag} style={{ background:"rgba(0,200,150,0.15)",border:"1px solid rgba(0,200,150,0.3)",color:"#00C896",padding:"4px 12px",borderRadius:100,fontSize:11,fontWeight:700 }}>{tag}</span>
+                  ))}
+                </div>
+                <div style={{ background:"rgba(255,184,0,0.12)",border:"1px solid rgba(255,184,0,0.3)",borderRadius:10,padding:"10px 16px",marginTop:8 }}>
+                  <p style={{ color:"#FFB800",fontSize:12,fontWeight:700,margin:0 }}>⚡ POWERED BY CLAUDE AI — Generates harder questions than UWorld, Archer & Kaplan. Each rationale has 7 structured sections with 12-15 sentences of clinical teaching.</p>
                 </div>
                 <div style={{ height:1,background:"rgba(0,200,150,0.2)",margin:"20px 0" }} />
                 <div style={{ display:"grid",gridTemplateColumns:"1fr 1fr 1fr",gap:16,marginBottom:24 }}>
